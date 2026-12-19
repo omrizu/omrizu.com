@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <title>Omrizu release history</title>
+  <id>https://omrizu.com/feed.xml</id>
+  <link rel="self" href="https://omrizu.com/feed.xml"/>
+  <link rel="alternate" href="https://omrizu.com/releases.html"/>
+  <author><name>Omrizu</name></author>
+  <updated>2026-12-19T00:00:00Z</updated>
+  <entry>
+    <title>Omrizu 153.9.0.9</title>
+    <id>tag:omrizu.com,2026:release-153.9.0.9</id>
+    <link rel="alternate" href="https://omrizu.com/releases.html#v153.9.0.9"/>
+    <link rel="related" href="https://github.com/omrizu/omrizu-updates/releases/tag/153.9.0.9"/>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Windows: installations in Program Files can update themselves again. Windows asks for administrator approval for the updater; declining is safe and keeps the update ready.&lt;/li&gt;&lt;li&gt;Windows installations of 153.9.0.8 or earlier in Program Files need to install this release once with the Windows installer; your profile is kept.&lt;/li&gt;&lt;li&gt;If an update cannot be installed, Omrizu links to a help page in English and Indonesian.&lt;/li&gt;&lt;li&gt;Security data refreshed: certificate revocation list, add-on blocklist and intermediate certificates.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>Omrizu 153.9.0.8</title>
+    <id>tag:omrizu.com,2026:release-153.9.0.8</id>
+    <link rel="alternate" href="https://omrizu.com/releases.html#v153.9.0.8"/>
+    <link rel="related" href="https://github.com/omrizu/omrizu-updates/releases/tag/153.9.0.8"/>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Settings → Extensions switches to the new theme’s colours as soon as you change theme.&lt;/li&gt;&lt;li&gt;Linux .deb: Omrizu is now updated by your package manager from Omrizu’s signed APT repository.&lt;/li&gt;&lt;li&gt;About Omrizu states how each edition is updated.&lt;/li&gt;&lt;li&gt;Mozilla’s add-on blocklist refreshed.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>Omrizu 153.9.0.7</title>
+    <id>tag:omrizu.com,2026:release-153.9.0.7</id>
+    <link rel="alternate" href="https://omrizu.com/releases.html#v153.9.0.7"/>
+    <link rel="related" href="https://github.com/omrizu/omrizu-updates/releases/tag/153.9.0.7"/>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Arctic Frost: browser pages are readable again, with no white text on pale backgrounds.&lt;/li&gt;&lt;li&gt;About Omrizu follows the selected theme.&lt;/li&gt;&lt;li&gt;Clearer placeholder text and disabled settings in every theme; toolbar and selected-tab colours restored in the dark themes.&lt;/li&gt;&lt;li&gt;Windows: the post-update step runs correctly after an update is installed.&lt;/li&gt;&lt;li&gt;Mozilla’s add-on blocklist refreshed.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>Omrizu 153.9.0.6</title>
+    <id>tag:omrizu.com,2026:release-153.9.0.6</id>
+    <link rel="alternate" href="https://omrizu.com/releases.html#v153.9.0.6"/>
+    <link rel="related" href="https://github.com/omrizu/omrizu-updates/releases/tag/153.9.0.6"/>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <content type="html">&lt;ul&gt;&lt;li&gt;The first update delivered through Omrizu’s own update service, to Omrizu 153.9.0.5. No feature changes.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+</feed>

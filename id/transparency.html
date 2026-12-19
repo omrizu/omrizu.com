@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#091423">
+  <meta name="description" content="Ke mana peramban Omrizu terhubung dengan sendirinya, dan mengapa.">
+  <title>Transparansi Jaringan Omrizu</title>
+  <link rel="alternate" type="application/atom+xml" title="Omrizu releases" href="../id/feed.xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Omrizu">
+  <meta property="og:title" content="Transparansi Jaringan Omrizu">
+  <meta property="og:description" content="Ke mana peramban Omrizu terhubung dengan sendirinya, dan mengapa.">
+  <meta property="og:url" content="https://omrizu.com/id/transparency.html">
+  <meta property="og:image" content="https://omrizu.com/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="id_ID">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../favicon.ico" sizes="32x32">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <link rel="alternate" hreflang="en" href="../transparency.html">
+  <link rel="alternate" hreflang="id" href="../id/transparency.html">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script src="../assets/site.js" defer></script>
+</head>
+<body class="page-transparency" id="top">
+  <a class="skip" href="#main">Lewati ke konten</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="brand" href="index.html" aria-label="Beranda Omrizu">
+        <img class="brand-mark" src="../assets/passage.svg" width="36" height="36" alt="">
+        <img class="brand-word" src="../assets/about-wordmark.svg" width="108" height="18" alt="">
+      </a>
+      <nav class="primary" aria-label="Navigasi utama">
+        <a href="index.html#privacy">Privasi</a>
+        <a href="index.html#features">Fitur</a>
+        <a href="install.html">Pemasangan</a>
+        <a href="wallpapers.html">Wallpaper</a>
+        <a href="transparency.html" aria-current="page">Transparansi</a>
+        <a href="about.html">Tentang</a>
+      </nav>
+      <div class="masthead-actions">
+        <nav class="lang" aria-label="Bahasa">
+          <a href="../transparency.html" hreflang="en" lang="en">EN</a>
+          <a href="transparency.html" hreflang="id" lang="id" aria-current="true">ID</a>
+        </nav>
+        <a class="btn btn-small" href="index.html#download">Unduh</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div class="surface-paper">
+      <div class="shell prose-shell">
+        <p class="banner">Untuk Omrizu 153.9.0.9, diperbarui 19 Desember 2026. Status verifikasi di bagian akhir mencantumkan apa yang sudah diuji sejauh ini.</p>
+        <article class="prose">
+<h1>Transparansi Jaringan</h1>
+<p><strong>Data yang paling privat adalah data yang tidak pernah dikumpulkan.</strong></p>
+<p>Di Omrizu, kami percaya privasi harus tertanam dalam teknologi yang Anda gunakan, bukan ditawarkan sebagai pengaturan opsional.</p>
+<ul><li>Tanpa pelacakan instalasi.</li><li>Tanpa analitik penggunaan.</li><li>Tanpa pengunggahan laporan kerusakan otomatis.</li><li>Tanpa telemetri iklan.</li><li>Tanpa telemetri produk—bahkan ke server kami sendiri.</li></ul>
+<p>Aktivitas penjelajahan Anda bukan produk untuk diukur, dimonetisasi, atau dijual.</p>
+<p>Privasi melalui arsitektur, bukan sekadar konfigurasi.</p>
+<h2>Yang dikumpulkan Omrizu</h2>
+<p>Tidak ada. Kami tidak menghitung instalasi atau pengguna, dan kami tidak menerima laporan kerusakan atau data penggunaan. Halaman ini menjelaskan <strong>kebijakan Omrizu sendiri</strong>.</p>
+<p>Satu-satunya layanan Omrizu yang dihubungi peramban adalah <strong>pemeriksaan pembaruan</strong>, yang memakai mekanisme pembaruan yang sudah dipakai Firefox dan Mullvad Browser:</p>
+<ul><li>Sekitar setiap 12 jam selama Omrizu berjalan, peramban menanyakan ke updates.omrizu.com apakah ada rilis yang lebih baru. Permintaan itu hanya berisi kanal pembaruan, jenis sistem operasi dan prosesor, serta versi Omrizu yang terpasang. Informasi ini sama untuk setiap instalasi rilis tersebut.</li><li>Pembaruan hanya diunduh setelah Anda setuju. Saat unduhan selesai, Omrizu memeriksa ukurannya. Sebelum apa pun dipasang, pembaru memeriksa tanda tangan rilis Omrizu, kanal pembaruan, dan bahwa versinya tidak lebih lama; jika salah satu pemeriksaan gagal, tidak ada yang dipasang.</li><li>updates.omrizu.com adalah situs statis di GitHub Pages, dan paket pembaruan diunduh dari GitHub. GitHub melihat alamat IP asal setiap permintaan dan menanganinya menurut pernyataan privasi GitHub. <strong>Omrizu tidak menerima catatan akses dari GitHub.</strong> GitHub menampilkan kepada proyek jumlah total unduhan untuk setiap berkas pembaruan, tanpa alamat IP atau rincian lain; kami tidak memakainya untuk mengenali siapa pun.</li><li>Paket Linux .deb tidak menjalankan pemeriksaan ini. Pengelola paket sistem Anda (APT) menanyakan versi baru ke repositori Omrizu yang ditandatangani, yang juga berada di GitHub, saat memperbarui daftar paketnya: ketika Anda menjalankan <code>sudo apt update</code>, atau secara otomatis jika aplikasi pembaruan sistem Anda melakukannya.</li></ul>
+<h2>Yang dapat dilihat layanan lain</h2>
+<p>Peramban tidak dapat bekerja tanpa berkomunikasi dengan komputer lain. Selain situs web yang Anda buka, Omrizu membuat koneksi di bawah ini <strong>dengan sendirinya</strong>. Koneksi ini bukan telemetri: tidak satu pun mengirim akun, ID perangkat, ID instalasi, atau pengukuran penggunaan. Namun koneksi ini tetap berdampak pada privasi, dan Anda perlu mengetahuinya:</p>
+<ul><li><strong>Layanan melihat alamat IP asal koneksi Anda.</strong> Pada koneksi langsung, itu alamat IP Anda sendiri, yang dapat mengungkap perkiraan lokasi dan penyedia internet Anda. Jika Anda memakai VPN atau proksi, layanan biasanya melihat alamat VPN atau proksi itu, dan operator VPN atau proksi dapat melihat alamat Anda. Di jendela privat dengan Tor, situs web melihat alamat relai keluar Tor.</li><li><strong>Sebagian koneksi ini berkaitan dengan penjelajahan Anda.</strong> Penyedia DNS Anda dapat mengetahui nama situs yang Anda kunjungi, dan otoritas sertifikat dapat mengetahui sertifikatnya yang sedang Anda periksa.</li><li><strong>Setiap layanan menangani data menurut kebijakannya sendiri, bukan kebijakan kami.</strong> Kami memilih layanan dengan cermat, tetapi kami tidak mengendalikan apa yang mereka catat atau simpan.</li></ul>
+<div class="table-scroll"><table><thead><tr><th scope="col">Koneksi</th><th scope="col">Penerima</th><th scope="col">Alasan</th><th scope="col">Yang diterima</th><th scope="col">Pilihan Anda</th></tr></thead><tbody><tr><th scope="row">DNS terenkripsi</th><td>Quad9 (nirlaba, Swiss)</td><td>Menerjemahkan nama situs menjadi alamat tanpa memperlihatkannya ke jaringan lokal Anda</td><td>Alamat IP asal koneksi Anda dan <strong>nama situs yang Anda kunjungi di jendela biasa</strong> (serta nama yang dimuat oleh halaman). Nama yang baru saja dicari dapat dijawab dari memori peramban tanpa permintaan baru. Di jendela privat dengan Tor, nama diselesaikan melalui Tor</td><td>Memilih penyedia lain, termasuk server DNS lokal Anda sendiri. Jika DNS terenkripsi dimatikan, nama-nama itu terlihat oleh jaringan Anda</td></tr><tr><th scope="row">Pemeriksaan pencabutan sertifikat (OCSP)</th><td>Otoritas yang menerbitkan sertifikat situs</td><td>Memastikan sertifikat situs tidak dicabut</td><td>Alamat IP asal koneksi Anda dan rujukan ke sertifikat tersebut, yang dapat menunjukkan <strong>situs yang sedang Anda buka</strong>. Perilaku pemeriksaan ini di jendela Tor belum diamati</td><td>Pemeriksaan dapat dimatikan di pengaturan Sertifikat, tetapi ini melemahkan perlindungan terhadap sertifikat yang dicabut</td></tr><tr><th scope="row">Pembaruan pengaya</th><td>Layanan pengaya Mozilla (addons.mozilla.org)</td><td>Menjaga uBlock Origin, NoScript, dan pengaya yang Anda pasang tetap mendapat perbaikan keamanan</td><td>Alamat IP asal koneksi Anda dan, untuk setiap pengaya terpasang, ID-nya, bersama ID aplikasi dan versi peramban (permintaan yang dipersingkat di bawah). Ini mengungkap <strong>pengaya apa saja yang Anda pasang</strong></td><td>Mematikan pembaruan pengaya otomatis (Anda lalu tidak mendapat perbaikan keamanan)</td></tr><tr><th scope="row">Pembaruan daftar pemblokiran</th><td>Host daftar uBlock Origin (jsDelivr, GitHub, Cloudflare, GitLab, dan penyusun daftar)</td><td>Menjaga pemblokiran iklan, pelacak, dan malware tetap mutakhir</td><td>Alamat IP asal koneksi Anda dan permintaan berkas daftar publik</td><td>Mematikan pembaruan daftar di uBlock Origin</td></tr><tr><th scope="row">Pemeriksaan pembaruan Omrizu (macOS, Windows, Linux .tar.xz)</th><td>updates.omrizu.com di GitHub Pages; paket pembaruan dari GitHub</td><td>Mengetahui apakah ada rilis Omrizu yang lebih baru; mengunduhnya setelah Anda setuju</td><td>Alamat IP asal koneksi Anda, serta kanal pembaruan, jenis sistem operasi dan prosesor, dan versi Omrizu (sama untuk setiap instalasi rilis tersebut)</td><td>Di Linux, memakai edisi .deb, yang menyerahkan pembaruan kepada pengelola paket Anda. Administrator dapat mematikan pemeriksaan pembaruan dengan kebijakan DisableAppUpdate; Anda lalu tidak menerima pembaruan keamanan</td></tr><tr><th scope="row">Pembaruan paket Linux (.deb)</th><td>Repositori APT Omrizu di GitHub, dihubungi oleh pengelola paket sistem Anda, bukan oleh peramban</td><td>Mengirimkan pembaruan Omrizu bertanda tangan melalui pengelola paket Anda</td><td>Alamat IP asal koneksi Anda, permintaan indeks repositori publik dan berkas paket, serta identitas APT sendiri (versinya)</td><td>Setel <code>Enabled: no</code> di /etc/apt/sources.list.d/omrizu.sources untuk berhenti menerima pembaruan Omrizu melalui APT</td></tr><tr><th scope="row">Tor, hanya saat Anda membuka jendela privat dengan Tor</th><td>Relai jaringan Tor</td><td>Mempersulit situs yang Anda buka di jendela itu untuk mengetahui alamat IP Anda</td><td>Menurut rancangannya, relai pertama melihat alamat IP Anda tetapi tidak melihat situsnya, dan relai keluar melihat situsnya tetapi tidak melihat alamat IP Anda. Tor mengurangi risiko ini tetapi tidak menghilangkannya: misalnya, apa yang Anda ketik atau akun yang Anda pakai untuk masuk tetap dapat mengenali Anda</td><td>Tor tidak pernah berjalan kecuali Anda membuka jendela tersebut</td></tr></tbody></table></div>
+<p>Omrizu memperpendek permintaan pembaruan pengaya hingga batas minimum yang dibutuhkan addons.mozilla.org (ID pengaya, nama dan versi peramban). Pengujian menunjukkan permintaan yang lebih pendek tetap memberikan pembaruan bertanda tangan yang kompatibel.</p>
+<h2>Yang dihapus Omrizu</h2>
+<p>Omrizu menghapus hal-hal berikut di dalam kode program atau tidak menyertakannya dalam build. Semuanya tidak sekadar disembunyikan di balik pengaturan:</p>
+<ul><li>telemetri Mozilla dan Glean;</li><li>ping penginstal dan pencopot, serta atribusi instalasi;</li><li>pengunggahan laporan kerusakan;</li><li>studi dan eksperimen;</li><li>konten bersponsor;</li><li>pelaporan penggunaan;</li><li>ping pengukuran sidik jari;</li><li>pengukuran yang menjaga privasi (DAP).</li></ul>
+<h2>Cara pemeriksaannya</h2>
+<ul><li><strong>Kode sumber:</strong> setiap build diperiksa oleh gerbang otomatis yang gagal bila salah satu penghapusan ini hilang, atau bila permintaan suatu koneksi berubah dari yang telah ditinjau.</li><li><strong>Saat berjalan:</strong> peramban dijalankan dengan profil uji baru, dan setiap koneksi yang dibuatnya dicatat lalu dibandingkan dengan register. Ini mencakup isi permintaan, bukan hanya tujuannya. Kami memeriksa apa yang dikirim Omrizu dengan sendirinya, terpisah dari apa yang dikirim situs web yang Anda buka.</li><li><strong>Tidak pernah dari pengguna:</strong> pemeriksaan ini hanya berjalan di mesin uji kami. Data dari pengguna sungguhan tidak pernah dikumpulkan untuk keperluan ini.</li><li><strong>Batasan:</strong> Sebuah uji hanya menunjukkan apa yang terjadi selama uji itu. Karena itulah pemeriksaan kode sumber dan register juga ada. Tidak ada peramban yang dapat menjanjikan anonimitas atau privasi yang sempurna. Situs web yang Anda kunjungi dan layanan di atas tetap menerima apa yang dijelaskan di sini.</li></ul>
+<h2>Status verifikasi</h2>
+<div class="table-scroll"><table><thead><tr><th scope="col">Platform</th><th scope="col">Pemeriksaan kode sumber dan paket</th><th scope="col">Pengamatan saat berjalan</th></tr></thead><tbody><tr><th scope="row">macOS (Intel)</th><td>Kandidat X2: lulus</td><td>Kandidat X2: peluncuran pertama, mulai ulang, penjelajahan biasa dan privat, diam, mengunjungi dua situs web. Semua koneksi sesuai register</td></tr><tr><th scope="row">Linux (x86-64)</th><td>Kandidat X2: lulus</td><td>Kandidat X2 (mesin virtual uji): skenario yang sama. Semua koneksi sesuai register</td></tr><tr><th scope="row">Windows (x86-64)</th><td>Kandidat X2: lulus</td><td>Menunggu (uji pemilik)</td></tr></tbody></table></div>
+<p>Pembaruan (153.9.0.7 hingga 153.9.0.9): di macOS dan Linux, uji langsung memperbarui rilis sebelumnya ke rilis yang diterbitkan dari updates.omrizu.com dan GitHub, hanya setelah pengguna setuju; di Debian 13, APT memasang dan memverifikasi Omrizu dari repositori bertanda tangan yang aktif. Windows: uji pemilik memperbarui salinan di luar Program Files ke 153.9.0.8, dan, untuk 153.9.0.9, instalasi di Program Files dengan akun administrator melalui permintaan izin Windows; paket yang diubah, tanpa tanda tangan, bertanda tangan salah, berkanal salah, dan versi lebih lama ditolak. Uji dengan akun Windows standar (bukan administrator) dan akun macOS standar masih belum dilakukan.</p>
+<p>Belum diamati dalam skenario saat berjalan register: lalu lintas saat instalasi, peningkatan, dan pencopotan, serta jendela Tor. Matriks skenario lengkap masih belum selesai.</p>
+<p>Register teknis mencantumkan setiap koneksi beserta rujukan kode sumber dan buktinya. Register itu adalah <code>NTR.md</code> di kode sumber Omrizu.</p>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="colophon">
+    <div class="shell">
+      <div class="colophon-top">
+        <div class="colophon-brand">
+          <a class="brand" href="index.html" aria-label="Beranda Omrizu">
+            <img class="brand-mark" src="../assets/passage.svg" width="36" height="36" alt="">
+            <img class="brand-word" src="../assets/about-wordmark.svg" width="108" height="18" alt="">
+          </a>
+          <p class="colophon-motto">Data yang paling privat adalah data yang tidak pernah dikumpulkan.</p>
+          <p class="colophon-tag">Lihat lebih jelas. Jelajahi dengan bebas.</p>
+        </div>
+        <nav class="colophon-cols" aria-label="Footer">
+          <div>
+            <h2>Produk</h2>
+            <a href="index.html#download">Unduh</a>
+            <a href="install.html">Pemasangan</a>
+            <a href="wallpapers.html">Wallpaper</a>
+            <a href="releases.html">Riwayat rilis</a>
+            <a href="https://addons.mozilla.org/firefox/addon/omrizu-chibiguard/">ChibiGuard</a>
+          </div>
+          <div>
+            <h2>Privasi</h2>
+            <a href="transparency.html">Transparansi</a>
+            <a href="roadmap.html">Status & peta jalan</a>
+            <a href="website-privacy.html">Privasi situs</a>
+            <a href="security.html">Laporkan masalah keamanan</a>
+          </div>
+          <div>
+            <h2>Proyek</h2>
+            <a href="about.html">Tentang</a>
+            <a href="faq.html">Tanya jawab</a>
+            <a href="https://updates.omrizu.com/help/update/">Bantuan pembaruan</a>
+            <a href="https://github.com/omrizu/omrizu-updates">Rilis di GitHub</a>
+          </div>
+        </nav>
+      </div>
+      <div class="colophon-bottom">
+        <p>Situs ini tidak memakai analitik, cookie, formulir, atau sumber daya eksternal. Server yang menampungnya melihat alamat IP Anda, seperti server web mana pun; unduhan berasal dari GitHub, yang juga melihatnya.</p>
+        <p>Fon: Space Grotesk, Tinos, dan Cousine (SIL Open Font License). <a href="../assets/fonts/FONTS.txt">OFL</a></p>
+        <a class="to-top" href="#top">Kembali ke atas ↑</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

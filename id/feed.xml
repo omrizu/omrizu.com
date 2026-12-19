@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="id">
+  <title>Riwayat rilis Omrizu</title>
+  <id>https://omrizu.com/id/feed.xml</id>
+  <link rel="self" href="https://omrizu.com/id/feed.xml"/>
+  <link rel="alternate" href="https://omrizu.com/id/releases.html"/>
+  <author><name>Omrizu</name></author>
+  <updated>2026-12-19T00:00:00Z</updated>
+  <entry>
+    <title>Omrizu 153.9.0.9</title>
+    <id>tag:omrizu.com,2026:release-153.9.0.9-id</id>
+    <link rel="alternate" href="https://omrizu.com/id/releases.html#v153.9.0.9"/>
+    <link rel="related" href="https://github.com/omrizu/omrizu-updates/releases/tag/153.9.0.9"/>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Windows: instalasi di Program Files kembali dapat memperbarui dirinya sendiri. Windows meminta persetujuan administrator untuk pembaru; menolaknya aman dan pembaruan tetap siap.&lt;/li&gt;&lt;li&gt;Instalasi Windows versi 153.9.0.8 atau lebih lama di Program Files perlu memasang rilis ini sekali dengan penginstal Windows; profil Anda tetap tersimpan.&lt;/li&gt;&lt;li&gt;Jika pembaruan tidak dapat dipasang, Omrizu menautkan ke halaman bantuan dalam bahasa Inggris dan Indonesia.&lt;/li&gt;&lt;li&gt;Data keamanan diperbarui: daftar pencabutan sertifikat, daftar blokir pengaya, dan sertifikat perantara.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>Omrizu 153.9.0.8</title>
+    <id>tag:omrizu.com,2026:release-153.9.0.8-id</id>
+    <link rel="alternate" href="https://omrizu.com/id/releases.html#v153.9.0.8"/>
+    <link rel="related" href="https://github.com/omrizu/omrizu-updates/releases/tag/153.9.0.8"/>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Pengaturan → Ekstensi langsung berganti ke warna tema baru begitu Anda mengganti tema.&lt;/li&gt;&lt;li&gt;Linux .deb: Omrizu kini diperbarui oleh pengelola paket Anda dari repositori APT Omrizu yang ditandatangani.&lt;/li&gt;&lt;li&gt;Tentang Omrizu menjelaskan cara setiap edisi diperbarui.&lt;/li&gt;&lt;li&gt;Daftar blokir pengaya Mozilla diperbarui.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>Omrizu 153.9.0.7</title>
+    <id>tag:omrizu.com,2026:release-153.9.0.7-id</id>
+    <link rel="alternate" href="https://omrizu.com/id/releases.html#v153.9.0.7"/>
+    <link rel="related" href="https://github.com/omrizu/omrizu-updates/releases/tag/153.9.0.7"/>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Arctic Frost: halaman peramban kembali mudah dibaca, tanpa teks putih di atas latar pucat.&lt;/li&gt;&lt;li&gt;Tentang Omrizu mengikuti tema yang dipilih.&lt;/li&gt;&lt;li&gt;Teks petunjuk dan pengaturan nonaktif lebih jelas di setiap tema; warna bilah alat dan tab terpilih dipulihkan pada tema gelap.&lt;/li&gt;&lt;li&gt;Windows: langkah pascapembaruan berjalan dengan benar setelah pembaruan dipasang.&lt;/li&gt;&lt;li&gt;Daftar blokir pengaya Mozilla diperbarui.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>Omrizu 153.9.0.6</title>
+    <id>tag:omrizu.com,2026:release-153.9.0.6-id</id>
+    <link rel="alternate" href="https://omrizu.com/id/releases.html#v153.9.0.6"/>
+    <link rel="related" href="https://github.com/omrizu/omrizu-updates/releases/tag/153.9.0.6"/>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Pembaruan pertama yang dikirim melalui layanan pembaruan Omrizu sendiri, untuk Omrizu 153.9.0.5. Tidak ada perubahan fitur.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+</feed>

@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#091423">
+  <meta name="description" content="How to download, check, install and update Omrizu on Windows, macOS and Linux.">
+  <title>Install and update Omrizu</title>
+  <link rel="alternate" type="application/atom+xml" title="Omrizu releases" href="feed.xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Omrizu">
+  <meta property="og:title" content="Install and update Omrizu">
+  <meta property="og:description" content="How to download, check, install and update Omrizu on Windows, macOS and Linux.">
+  <meta property="og:url" content="https://omrizu.com/install.html">
+  <meta property="og:image" content="https://omrizu.com/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="alternate" hreflang="en" href="install.html">
+  <link rel="alternate" hreflang="id" href="id/install.html">
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body class="page-install" id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="brand" href="index.html" aria-label="Omrizu home">
+        <img class="brand-mark" src="assets/passage.svg" width="36" height="36" alt="">
+        <img class="brand-word" src="assets/about-wordmark.svg" width="108" height="18" alt="">
+      </a>
+      <nav class="primary" aria-label="Main navigation">
+        <a href="index.html#privacy">Privacy</a>
+        <a href="index.html#features">Features</a>
+        <a href="install.html" aria-current="page">Install</a>
+        <a href="wallpapers.html">Wallpapers</a>
+        <a href="transparency.html">Transparency</a>
+        <a href="about.html">About</a>
+      </nav>
+      <div class="masthead-actions">
+        <nav class="lang" aria-label="Language">
+          <a href="install.html" hreflang="en" lang="en" aria-current="true">EN</a>
+          <a href="id/install.html" hreflang="id" lang="id">ID</a>
+        </nav>
+        <a class="btn btn-small" href="index.html#download">Download</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="page-hero surface-ink" aria-labelledby="install-title">
+      <div class="shell">
+        <p class="kicker">Install and update</p>
+        <h1 id="install-title" class="display display-page">Install Omrizu with confidence.</h1>
+        <p class="lede">Check the file, install it, and let Omrizu keep itself up to date. Installing a new version over an existing one keeps your profile, bookmarks and settings.</p>
+      </div>
+    </section>
+
+    <div class="surface-paper guide-wrap">
+      <div class="shell guide">
+        <nav class="guide-toc" aria-labelledby="toc-title">
+          <p class="kicker" id="toc-title">On this page</p>
+          <a href="#check">1. Check the download</a>
+          <a href="#windows">2. Windows 11</a>
+          <a href="#macos">3. Intel macOS</a>
+          <a href="#linux">4. Linux</a>
+          <a href="#updating">5. Updating</a>
+          <a href="#manual">6. One-time manual upgrades</a>
+          <a href="#failed">7. If an update fails</a>
+          <a class="btn btn-dark btn-small" href="index.html#download">Back to downloads</a>
+        </nav>
+        <div class="guide-body">
+          <section id="check" class="guide-section">
+            <h2>1. Check the download</h2>
+            <p>Compare the SHA-256 published on the download section and in the release notes with the one your computer calculates. Continue only if they match exactly. Open a terminal in the folder where the file was saved:</p>
+            <div class="cmd"><p class="cmd-label">Windows (PowerShell)</p><pre><code>Get-FileHash .\omrizu-windows-x86_64-153.9.0.9-setup.exe</code></pre></div>
+            <div class="cmd"><p class="cmd-label">macOS (Terminal)</p><pre><code>shasum -a 256 omrizu-macos-x86_64-153.9.0.9.dmg</code></pre></div>
+            <div class="cmd"><p class="cmd-label">Linux</p><pre><code>sha256sum omrizu_153.9.0-1omrizu17_amd64.deb
+sha256sum omrizu-linux-x86_64-153.9.0.9.tar.xz</code></pre></div>
+            <table class="sums">
+              <tbody>
+                <tr><th scope="row"><code>omrizu-windows-x86_64-153.9.0.9-setup.exe</code></th><td><code>10ed7927e3700374c8d9fe60c15edd540b825b88caf01fff2f05956961305b7b</code></td></tr>
+                <tr><th scope="row"><code>omrizu-macos-x86_64-153.9.0.9.dmg</code></th><td><code>472a98e77a9c31781d894a379476a159c0b592dd57a7f0ed827330069af79bbf</code></td></tr>
+                <tr><th scope="row"><code>omrizu_153.9.0-1omrizu17_amd64.deb</code></th><td><code>ff21921724274a530f4860b7fadd3e9d005c976cbb4a6f4ae0bc0e779930fbde</code></td></tr>
+                <tr><th scope="row"><code>omrizu-linux-x86_64-153.9.0.9.tar.xz</code></th><td><code>715038716c9d15e64a90a6c4c24383b04dedf7d82ffb70d68c6af4a38d2629c0</code></td></tr>
+              </tbody>
+            </table>
+            <p class="callout">If the values differ, delete the file and download it again from the official release. Never open a file whose checksum does not match.</p>
+          <h3 id="signature">Optional: verify the signed checksum list</h3>
+          <p>Checksums on a web page are only as trustworthy as the page. For a stronger check, the release includes SHA256SUMS.asc, a list of every file’s SHA-256 signed with Omrizu’s release key. With GnuPG installed:</p>
+          <div class="cmd"><pre><code>curl -LO https://omrizu.com/assets/omrizu-release-key.asc
+curl -LO https://github.com/omrizu/omrizu-updates/releases/download/153.9.0.9/SHA256SUMS.asc
+gpg --show-keys omrizu-release-key.asc
+gpg --import omrizu-release-key.asc
+gpg --verify SHA256SUMS.asc</code></pre></div>
+          <p>Before importing, check that the key’s fingerprint is exactly the one below. Continue only if GnuPG then reports a good signature from that key, and your file’s SHA-256 is in the list:</p>
+          <p><code class="fpr">BCAD 0203 9866 E0AC C173  36A1 6FCC 28E0 0328 10FC</code></p>
+          <p><a class="text-link" href="assets/omrizu-release-key.asc" download>Download Omrizu’s public signing key <span aria-hidden="true">↓</span></a></p>
+          </section>
+
+          <section id="windows" class="guide-section">
+            <h2>2. Windows 11</h2>
+            <ol class="numbered">
+              <li>Run <code>omrizu-windows-x86_64-153.9.0.9-setup.exe</code> after its SHA-256 matched.</li>
+              <li>Because the installer is not code-signed, Windows SmartScreen may say “Windows protected your PC”. Choose <strong>More info</strong>, then <strong>Run anyway</strong>, only for this file. Windows also shows “Publisher: Unknown”.</li>
+              <li>Omrizu installs to <code>C:\Program Files\Omrizu</code>.</li>
+            </ol>
+            <p><a class="btn btn-dark" href="https://github.com/omrizu/omrizu-updates/releases/download/153.9.0.9/omrizu-windows-x86_64-153.9.0.9-setup.exe">Download for Windows</a></p>
+          </section>
+
+          <section id="macos" class="guide-section">
+            <h2>3. Intel macOS</h2>
+            <ol class="numbered">
+              <li>Open <code>omrizu-macos-x86_64-153.9.0.9.dmg</code> and drag OMRIZU to Applications.</li>
+              <li>Omrizu is not notarised by Apple, so macOS refuses to open it the first time.</li>
+              <li>After checking the SHA-256, open <strong>System Settings → Privacy &amp; Security</strong> and choose <strong>Open Anyway</strong> for OMRIZU.</li>
+            </ol>
+            <p><a class="btn btn-dark" href="https://github.com/omrizu/omrizu-updates/releases/download/153.9.0.9/omrizu-macos-x86_64-153.9.0.9.dmg">Download for Intel Mac</a></p>
+          </section>
+
+          <section id="linux" class="guide-section">
+            <h2>4. Linux</h2>
+            <h3>.deb for Debian, Ubuntu and Mint</h3>
+            <p>Install it once. The package adds Omrizu’s signed APT repository, so every later update arrives with your system updates.</p>
+            <div class="cmd"><pre><code>sudo apt install ./omrizu_153.9.0-1omrizu17_amd64.deb</code></pre></div>
+            <p><a class="text-link" href="https://updates.omrizu.com/linux/">Repository details and key fingerprints <span aria-hidden="true">→</span></a></p>
+            <h3>.tar.xz archive</h3>
+            <p>Extract it into a folder your account owns, such as your home folder, and start <code>OMRIZU/Browser/omrizu</code>. This edition updates itself.</p>
+            <div class="cmd"><pre><code>tar -xJf omrizu-linux-x86_64-153.9.0.9.tar.xz
+./OMRIZU/Browser/omrizu</code></pre></div>
+            <p class="btn-row"><a class="btn btn-dark" href="https://github.com/omrizu/omrizu-updates/releases/download/apt/omrizu_153.9.0-1omrizu17_amd64.deb">Download .deb</a> <a class="btn btn-outline" href="https://github.com/omrizu/omrizu-updates/releases/download/153.9.0.9/omrizu-linux-x86_64-153.9.0.9.tar.xz">.tar.xz archive</a></p>
+          </section>
+
+          <section id="updating" class="guide-section">
+            <h2>5. Updating</h2>
+            <p>Omrizu checks for updates and asks before downloading. When you choose <strong>Restart to Update Omrizu</strong>, the updater verifies the package before installing it.</p>
+            <ul class="plain">
+              <li><strong>Windows:</strong> Windows then asks for permission for <code>C:\Program Files\Omrizu\updater.exe</code>. Approve only a request that appears right after you chose to update. Declining is safe and changes nothing.</li>
+              <li><strong>macOS:</strong> open Omrizu from the account that installed it.</li>
+              <li><strong>Linux .deb:</strong> run <code>sudo apt update &amp;&amp; sudo apt upgrade</code>, or let your software updater do it.</li>
+            </ul>
+          </section>
+
+          <section id="manual" class="guide-section">
+            <h2>6. One-time manual upgrades</h2>
+            <p>Windows installations of 153.9.0.8 or earlier in Program Files cannot update themselves to 153.9.0.9. Install 153.9.0.9 once with the installer; your profile is kept. Later updates work as described above.</p>
+            <p>Linux .deb installations of 153.9.0.7 or earlier: install the current .deb once; later updates arrive through APT.</p>
+          </section>
+
+          <section id="failed" class="guide-section">
+            <h2>7. If an update fails</h2>
+            <p>Omrizu links to its update help page, which explains the cause and how to update safely. If a check fails, nothing is installed.</p>
+            <p><a class="text-link" href="https://updates.omrizu.com/help/update/">Open the update help page <span aria-hidden="true">→</span></a></p>
+          </section>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="colophon">
+    <div class="shell">
+      <div class="colophon-top">
+        <div class="colophon-brand">
+          <a class="brand" href="index.html" aria-label="Omrizu home">
+            <img class="brand-mark" src="assets/passage.svg" width="36" height="36" alt="">
+            <img class="brand-word" src="assets/about-wordmark.svg" width="108" height="18" alt="">
+          </a>
+          <p class="colophon-motto">The most private data is the data that was never collected.</p>
+          <p class="colophon-tag">See clearly. Browse freely.</p>
+        </div>
+        <nav class="colophon-cols" aria-label="Footer">
+          <div>
+            <h2>Product</h2>
+            <a href="index.html#download">Download</a>
+            <a href="install.html">Install</a>
+            <a href="wallpapers.html">Wallpapers</a>
+            <a href="releases.html">Release history</a>
+            <a href="https://addons.mozilla.org/firefox/addon/omrizu-chibiguard/">ChibiGuard</a>
+          </div>
+          <div>
+            <h2>Privacy</h2>
+            <a href="transparency.html">Transparency</a>
+            <a href="roadmap.html">Status & roadmap</a>
+            <a href="website-privacy.html">Website privacy</a>
+            <a href="security.html">Report a security issue</a>
+          </div>
+          <div>
+            <h2>Project</h2>
+            <a href="about.html">About</a>
+            <a href="faq.html">FAQ</a>
+            <a href="https://updates.omrizu.com/help/update/">Update help</a>
+            <a href="https://github.com/omrizu/omrizu-updates">Releases on GitHub</a>
+          </div>
+        </nav>
+      </div>
+      <div class="colophon-bottom">
+        <p>This website has no analytics, cookies, forms or external resources. The server that hosts it sees your IP address, as any web server does; downloads come from GitHub, which sees it too.</p>
+        <p>Fonts: Space Grotesk, Tinos and Cousine (SIL Open Font License). <a href="assets/fonts/FONTS.txt">OFL</a></p>
+        <a class="to-top" href="#top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

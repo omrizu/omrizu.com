@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#091423">
+  <meta name="description" content="Where Omrizu stands today, its known limitations and what comes next, without promised dates.">
+  <title>Omrizu status and roadmap</title>
+  <link rel="alternate" type="application/atom+xml" title="Omrizu releases" href="feed.xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Omrizu">
+  <meta property="og:title" content="Omrizu status and roadmap">
+  <meta property="og:description" content="Where Omrizu stands today, its known limitations and what comes next, without promised dates.">
+  <meta property="og:url" content="https://omrizu.com/roadmap.html">
+  <meta property="og:image" content="https://omrizu.com/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="alternate" hreflang="en" href="roadmap.html">
+  <link rel="alternate" hreflang="id" href="id/roadmap.html">
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body class="page-roadmap" id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="brand" href="index.html" aria-label="Omrizu home">
+        <img class="brand-mark" src="assets/passage.svg" width="36" height="36" alt="">
+        <img class="brand-word" src="assets/about-wordmark.svg" width="108" height="18" alt="">
+      </a>
+      <nav class="primary" aria-label="Main navigation">
+        <a href="index.html#privacy">Privacy</a>
+        <a href="index.html#features">Features</a>
+        <a href="install.html">Install</a>
+        <a href="wallpapers.html">Wallpapers</a>
+        <a href="transparency.html">Transparency</a>
+        <a href="about.html">About</a>
+      </nav>
+      <div class="masthead-actions">
+        <nav class="lang" aria-label="Language">
+          <a href="roadmap.html" hreflang="en" lang="en" aria-current="true">EN</a>
+          <a href="id/roadmap.html" hreflang="id" lang="id">ID</a>
+        </nav>
+        <a class="btn btn-small" href="index.html#download">Download</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="page-hero surface-ink" aria-labelledby="rm-title">
+      <div class="shell">
+        <p class="kicker">Status & roadmap</p>
+        <h1 id="rm-title" class="display display-page">Where things stand, and what’s next.</h1>
+        <p class="lede">The current release in plain terms, its known limitations, and what is being worked on. There are no promised dates: items ship when they are ready and tested.</p>
+      </div>
+    </section>
+    <section class="surface-paper" id="status" aria-labelledby="status-title">
+      <div class="shell narrow">
+        <h2 id="status-title" class="page-h2">In place</h2>
+        <dl class="status-rows">
+          <div><dt>Product telemetry</dt><dd class="pill pill-good">Removed</dd><dd class="status-text">Telemetry, usage reporting, crash-report uploads and installer pings inherited from Firefox were removed.</dd></div>
+          <div><dt>Signed updates</dt><dd class="pill pill-good">Active</dd><dd class="status-text">On Windows, macOS and Linux, with your agreement before every download.</dd></div>
+          <div><dt>Tor private windows</dt><dd class="pill pill-good">Available</dd><dd class="status-text">On Windows, macOS and Linux. Tor runs only while a Tor private window is open. <a class="text-link" href="https://check.torproject.org/">Verify your Tor connection ↗</a></dd></div>
+          <div><dt>Security data</dt><dd class="pill pill-neutral">Refreshed each release</dd><dd class="status-text">Certificate revocation and add-on blocklist data are refreshed before every release, most recently in 153.9.0.9. Separately authenticated updates for this data are being designed.</dd></div>
+          <div><dt>Native Shield</dt><dd class="pill pill-off">Disabled</dd><dd class="status-text">The native engine is disabled in current releases. Content and script controls use uBlock Origin and NoScript.</dd></div>
+        </dl>
+        <h2 class="page-h2" id="limitations">Known limitations</h2>
+        <ul class="plain limits">
+          <li>Windows and macOS programs are not yet signed by a recognised publisher.</li>
+          <li>Updates have been tested with administrator and standard accounts on Windows; the standard-account test on macOS is not complete.</li>
+          <li>On Windows, the first start after installing or updating can take noticeably longer. The cause is under investigation.</li>
+          <li>Network observation of the Windows version is still pending.</li>
+          <li>Apple Silicon Macs and mobile devices are not supported yet.</li>
+        </ul>
+        <h2 class="page-h2" id="next">Next</h2>
+        <ul class="roadmap">
+          <li class="rm-item reveal"><div class="rm-head"><h2>A “Browse Firefox Add-ons” link in Settings</h2><span class="pill pill-good">Next release</span></div><p>Opens Mozilla Add-ons in a normal tab only when you click it. Ready for the next release.</p></li>
+          <li class="rm-item reveal"><div class="rm-head"><h2>Update test with a standard macOS account</h2><span class="pill pill-exp">In progress</span></div><p>Updates have been tested with administrator and standard Windows accounts; the same test with a standard macOS account is still to be completed.</p></li>
+          <li class="rm-item reveal"><div class="rm-head"><h2>Windows start-up time</h2><span class="pill pill-exp">In progress</span></div><p>The first start after installing or updating can take noticeably longer on Windows. The cause is being investigated.</p></li>
+          <li class="rm-item reveal"><div class="rm-head"><h2>Network observation on Windows</h2><span class="pill pill-exp">In progress</span></div><p>The connections of the macOS and Linux versions have been observed and documented; the same check for Windows is pending.</p></li>
+          <li class="rm-item reveal"><div class="rm-head"><h2>Separately authenticated security-data updates</h2><span class="pill pill-neutral">Being designed</span></div><p>Today, certificate revocation and add-on blocklist data are refreshed with every release. A way to update them between releases, with their own authentication, is being designed.</p></li>
+          <li class="rm-item reveal"><div class="rm-head"><h2>Recognised publisher signing</h2><span class="pill pill-private">Under consideration</span></div><p>Signing the Windows and macOS programs as a recognised publisher would remove the “Unknown publisher” warnings. Options that fit an independent project are being explored.</p></li>
+          <li class="rm-item reveal"><div class="rm-head"><h2>Apple Silicon</h2><span class="pill pill-private">Under consideration</span></div><p>A native build for Apple Silicon Macs is under consideration.</p></li>
+        </ul>
+        <p class="after-links"><a class="text-link" href="faq.html">FAQ <span aria-hidden="true">→</span></a> <a class="text-link" href="about.html#ecosystem">Ecosystem <span aria-hidden="true">→</span></a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="colophon">
+    <div class="shell">
+      <div class="colophon-top">
+        <div class="colophon-brand">
+          <a class="brand" href="index.html" aria-label="Omrizu home">
+            <img class="brand-mark" src="assets/passage.svg" width="36" height="36" alt="">
+            <img class="brand-word" src="assets/about-wordmark.svg" width="108" height="18" alt="">
+          </a>
+          <p class="colophon-motto">The most private data is the data that was never collected.</p>
+          <p class="colophon-tag">See clearly. Browse freely.</p>
+        </div>
+        <nav class="colophon-cols" aria-label="Footer">
+          <div>
+            <h2>Product</h2>
+            <a href="index.html#download">Download</a>
+            <a href="install.html">Install</a>
+            <a href="wallpapers.html">Wallpapers</a>
+            <a href="releases.html">Release history</a>
+            <a href="https://addons.mozilla.org/firefox/addon/omrizu-chibiguard/">ChibiGuard</a>
+          </div>
+          <div>
+            <h2>Privacy</h2>
+            <a href="transparency.html">Transparency</a>
+            <a href="roadmap.html">Status & roadmap</a>
+            <a href="website-privacy.html">Website privacy</a>
+            <a href="security.html">Report a security issue</a>
+          </div>
+          <div>
+            <h2>Project</h2>
+            <a href="about.html">About</a>
+            <a href="faq.html">FAQ</a>
+            <a href="https://updates.omrizu.com/help/update/">Update help</a>
+            <a href="https://github.com/omrizu/omrizu-updates">Releases on GitHub</a>
+          </div>
+        </nav>
+      </div>
+      <div class="colophon-bottom">
+        <p>This website has no analytics, cookies, forms or external resources. The server that hosts it sees your IP address, as any web server does; downloads come from GitHub, which sees it too.</p>
+        <p>Fonts: Space Grotesk, Tinos and Cousine (SIL Open Font License). <a href="assets/fonts/FONTS.txt">OFL</a></p>
+        <a class="to-top" href="#top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

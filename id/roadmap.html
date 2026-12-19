@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#091423">
+  <meta name="description" content="Kondisi Omrizu saat ini, keterbatasan yang diketahui, dan langkah selanjutnya, tanpa tanggal yang dijanjikan.">
+  <title>Status dan peta jalan Omrizu</title>
+  <link rel="alternate" type="application/atom+xml" title="Omrizu releases" href="../id/feed.xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Omrizu">
+  <meta property="og:title" content="Status dan peta jalan Omrizu">
+  <meta property="og:description" content="Kondisi Omrizu saat ini, keterbatasan yang diketahui, dan langkah selanjutnya, tanpa tanggal yang dijanjikan.">
+  <meta property="og:url" content="https://omrizu.com/id/roadmap.html">
+  <meta property="og:image" content="https://omrizu.com/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="id_ID">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../favicon.ico" sizes="32x32">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <link rel="alternate" hreflang="en" href="../roadmap.html">
+  <link rel="alternate" hreflang="id" href="../id/roadmap.html">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script src="../assets/site.js" defer></script>
+</head>
+<body class="page-roadmap" id="top">
+  <a class="skip" href="#main">Lewati ke konten</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="brand" href="index.html" aria-label="Beranda Omrizu">
+        <img class="brand-mark" src="../assets/passage.svg" width="36" height="36" alt="">
+        <img class="brand-word" src="../assets/about-wordmark.svg" width="108" height="18" alt="">
+      </a>
+      <nav class="primary" aria-label="Navigasi utama">
+        <a href="index.html#privacy">Privasi</a>
+        <a href="index.html#features">Fitur</a>
+        <a href="install.html">Pemasangan</a>
+        <a href="wallpapers.html">Wallpaper</a>
+        <a href="transparency.html">Transparansi</a>
+        <a href="about.html">Tentang</a>
+      </nav>
+      <div class="masthead-actions">
+        <nav class="lang" aria-label="Bahasa">
+          <a href="../roadmap.html" hreflang="en" lang="en">EN</a>
+          <a href="roadmap.html" hreflang="id" lang="id" aria-current="true">ID</a>
+        </nav>
+        <a class="btn btn-small" href="index.html#download">Unduh</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="page-hero surface-ink" aria-labelledby="rm-title">
+      <div class="shell">
+        <p class="kicker">Status & peta jalan</p>
+        <h1 id="rm-title" class="display display-page">Kondisi saat ini, dan selanjutnya.</h1>
+        <p class="lede">Rilis saat ini dengan bahasa sederhana, keterbatasan yang diketahui, dan apa yang sedang dikerjakan. Tidak ada tanggal yang dijanjikan: setiap butir dirilis ketika sudah siap dan teruji.</p>
+      </div>
+    </section>
+    <section class="surface-paper" id="status" aria-labelledby="status-title">
+      <div class="shell narrow">
+        <h2 id="status-title" class="page-h2">Sudah berjalan</h2>
+        <dl class="status-rows">
+          <div><dt>Telemetri produk</dt><dd class="pill pill-good">Dihapus</dd><dd class="status-text">Telemetri, pelaporan penggunaan, pengunggahan laporan kerusakan, dan ping penginstal bawaan Firefox telah dihapus.</dd></div>
+          <div><dt>Pembaruan bertanda tangan</dt><dd class="pill pill-good">Aktif</dd><dd class="status-text">Di Windows, macOS, dan Linux, dengan persetujuan Anda sebelum setiap unduhan.</dd></div>
+          <div><dt>Jendela privat dengan Tor</dt><dd class="pill pill-good">Tersedia</dd><dd class="status-text">Di Windows, macOS, dan Linux. Tor hanya berjalan selama jendela privat Tor terbuka. <a class="text-link" href="https://check.torproject.org/">Verifikasi koneksi Tor Anda ↗</a></dd></div>
+          <div><dt>Data keamanan</dt><dd class="pill pill-neutral">Diperbarui setiap rilis</dd><dd class="status-text">Data pencabutan sertifikat dan daftar blokir pengaya diperbarui sebelum setiap rilis, terakhir di 153.9.0.9. Pembaruan data ini yang diautentikasi secara terpisah sedang dirancang.</dd></div>
+          <div><dt>Shield bawaan</dt><dd class="pill pill-off">Nonaktif</dd><dd class="status-text">Mesin bawaan dinonaktifkan pada rilis saat ini. Kontrol konten dan skrip menggunakan uBlock Origin dan NoScript.</dd></div>
+        </dl>
+        <h2 class="page-h2" id="limitations">Keterbatasan yang diketahui</h2>
+        <ul class="plain limits">
+          <li>Program Windows dan macOS belum ditandatangani oleh penerbit yang dikenal.</li>
+          <li>Pembaruan telah diuji dengan akun administrator dan akun standar di Windows; pengujian akun standar di macOS belum selesai.</li>
+          <li>Di Windows, permulaan pertama setelah pemasangan atau pembaruan dapat memakan waktu jauh lebih lama. Penyebabnya sedang diselidiki.</li>
+          <li>Pengamatan jaringan versi Windows masih menunggu.</li>
+          <li>Mac Apple Silicon dan perangkat seluler belum didukung.</li>
+        </ul>
+        <h2 class="page-h2" id="next">Selanjutnya</h2>
+        <ul class="roadmap">
+          <li class="rm-item reveal"><div class="rm-head"><h2>Tautan “Jelajahi Pengaya Firefox” di Pengaturan</h2><span class="pill pill-good">Rilis berikutnya</span></div><p>Membuka Mozilla Add-ons di tab biasa hanya ketika Anda mengekliknya. Siap untuk rilis berikutnya.</p></li>
+          <li class="rm-item reveal"><div class="rm-head"><h2>Pengujian pembaruan dengan akun standar macOS</h2><span class="pill pill-exp">Sedang berjalan</span></div><p>Pembaruan telah diuji dengan akun administrator dan akun standar Windows; pengujian yang sama dengan akun standar macOS masih harus diselesaikan.</p></li>
+          <li class="rm-item reveal"><div class="rm-head"><h2>Waktu permulaan di Windows</h2><span class="pill pill-exp">Sedang berjalan</span></div><p>Permulaan pertama setelah pemasangan atau pembaruan di Windows dapat memakan waktu jauh lebih lama. Penyebabnya sedang diselidiki.</p></li>
+          <li class="rm-item reveal"><div class="rm-head"><h2>Pengamatan jaringan di Windows</h2><span class="pill pill-exp">Sedang berjalan</span></div><p>Koneksi versi macOS dan Linux telah diamati dan didokumentasikan; pemeriksaan yang sama untuk Windows masih menunggu.</p></li>
+          <li class="rm-item reveal"><div class="rm-head"><h2>Pembaruan data keamanan dengan autentikasi terpisah</h2><span class="pill pill-neutral">Sedang dirancang</span></div><p>Saat ini, data pencabutan sertifikat dan daftar blokir pengaya diperbarui di setiap rilis. Cara untuk memperbaruinya di antara rilis, dengan autentikasinya sendiri, sedang dirancang.</p></li>
+          <li class="rm-item reveal"><div class="rm-head"><h2>Penandatanganan oleh penerbit yang dikenal</h2><span class="pill pill-private">Sedang dipertimbangkan</span></div><p>Penandatanganan program Windows dan macOS sebagai penerbit yang dikenal akan menghilangkan peringatan “Penerbit tidak dikenal”. Opsi yang sesuai untuk proyek independen sedang dijajaki.</p></li>
+          <li class="rm-item reveal"><div class="rm-head"><h2>Apple Silicon</h2><span class="pill pill-private">Sedang dipertimbangkan</span></div><p>Build asli untuk Mac Apple Silicon sedang dipertimbangkan.</p></li>
+        </ul>
+        <p class="after-links"><a class="text-link" href="faq.html">Tanya jawab <span aria-hidden="true">→</span></a> <a class="text-link" href="about.html#ecosystem">Ekosistem <span aria-hidden="true">→</span></a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="colophon">
+    <div class="shell">
+      <div class="colophon-top">
+        <div class="colophon-brand">
+          <a class="brand" href="index.html" aria-label="Beranda Omrizu">
+            <img class="brand-mark" src="../assets/passage.svg" width="36" height="36" alt="">
+            <img class="brand-word" src="../assets/about-wordmark.svg" width="108" height="18" alt="">
+          </a>
+          <p class="colophon-motto">Data yang paling privat adalah data yang tidak pernah dikumpulkan.</p>
+          <p class="colophon-tag">Lihat lebih jelas. Jelajahi dengan bebas.</p>
+        </div>
+        <nav class="colophon-cols" aria-label="Footer">
+          <div>
+            <h2>Produk</h2>
+            <a href="index.html#download">Unduh</a>
+            <a href="install.html">Pemasangan</a>
+            <a href="wallpapers.html">Wallpaper</a>
+            <a href="releases.html">Riwayat rilis</a>
+            <a href="https://addons.mozilla.org/firefox/addon/omrizu-chibiguard/">ChibiGuard</a>
+          </div>
+          <div>
+            <h2>Privasi</h2>
+            <a href="transparency.html">Transparansi</a>
+            <a href="roadmap.html">Status & peta jalan</a>
+            <a href="website-privacy.html">Privasi situs</a>
+            <a href="security.html">Laporkan masalah keamanan</a>
+          </div>
+          <div>
+            <h2>Proyek</h2>
+            <a href="about.html">Tentang</a>
+            <a href="faq.html">Tanya jawab</a>
+            <a href="https://updates.omrizu.com/help/update/">Bantuan pembaruan</a>
+            <a href="https://github.com/omrizu/omrizu-updates">Rilis di GitHub</a>
+          </div>
+        </nav>
+      </div>
+      <div class="colophon-bottom">
+        <p>Situs ini tidak memakai analitik, cookie, formulir, atau sumber daya eksternal. Server yang menampungnya melihat alamat IP Anda, seperti server web mana pun; unduhan berasal dari GitHub, yang juga melihatnya.</p>
+        <p>Fon: Space Grotesk, Tinos, dan Cousine (SIL Open Font License). <a href="../assets/fonts/FONTS.txt">OFL</a></p>
+        <a class="to-top" href="#top">Kembali ke atas ↑</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

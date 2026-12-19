@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#091423">
+  <meta name="description" content="Answers to common questions about Omrizu: IP addresses, extensions, data, updates and warnings.">
+  <title>Omrizu FAQ</title>
+  <link rel="alternate" type="application/atom+xml" title="Omrizu releases" href="feed.xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Omrizu">
+  <meta property="og:title" content="Omrizu FAQ">
+  <meta property="og:description" content="Answers to common questions about Omrizu: IP addresses, extensions, data, updates and warnings.">
+  <meta property="og:url" content="https://omrizu.com/faq.html">
+  <meta property="og:image" content="https://omrizu.com/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="alternate" hreflang="en" href="faq.html">
+  <link rel="alternate" hreflang="id" href="id/faq.html">
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body class="page-faq" id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="brand" href="index.html" aria-label="Omrizu home">
+        <img class="brand-mark" src="assets/passage.svg" width="36" height="36" alt="">
+        <img class="brand-word" src="assets/about-wordmark.svg" width="108" height="18" alt="">
+      </a>
+      <nav class="primary" aria-label="Main navigation">
+        <a href="index.html#privacy">Privacy</a>
+        <a href="index.html#features">Features</a>
+        <a href="install.html">Install</a>
+        <a href="wallpapers.html">Wallpapers</a>
+        <a href="transparency.html">Transparency</a>
+        <a href="about.html">About</a>
+      </nav>
+      <div class="masthead-actions">
+        <nav class="lang" aria-label="Language">
+          <a href="faq.html" hreflang="en" lang="en" aria-current="true">EN</a>
+          <a href="id/faq.html" hreflang="id" lang="id">ID</a>
+        </nav>
+        <a class="btn btn-small" href="index.html#download">Download</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="page-hero surface-ink" aria-labelledby="faq-title">
+      <div class="shell">
+        <p class="kicker">Questions</p>
+        <h1 id="faq-title" class="display display-page">Frequently asked questions.</h1>
+        <p class="lede">Short, honest answers. If something here seems to contradict the Network Transparency statement, the statement is authoritative.</p>
+      </div>
+    </section>
+    <section class="surface-paper" aria-labelledby="faq-title">
+      <div class="shell narrow">
+        <div class="faq">
+          <details class="faq-item" id="q1"><summary>Is Omrizu a VPN? Does it hide my IP address?</summary><p>No. In normal windows, websites see your IP address as they would with any browser. Omrizu’s optional Tor private windows, available on Windows, macOS and Linux, send traffic through the Tor network, which hides your IP address from the sites you visit. To confirm that a window uses Tor, open check.torproject.org in it. To hide it in normal windows, use a VPN you trust.</p></details>
+          <details class="faq-item" id="q2"><summary>How is Omrizu different from Firefox?</summary><p>Omrizu is built on Firefox ESR, so websites work the same way. The difference is what surrounds it: telemetry, usage reporting and crash-report uploads are removed, browsing is always private, uBlock Origin and NoScript are included, the Privacy Command Centre shows your protection at a glance, and updates come from Omrizu, signed with Omrizu’s release key.</p></details>
+          <details class="faq-item" id="q3"><summary>How is it different from Mullvad Browser?</summary><p>Omrizu builds on Mullvad Browser’s privacy foundations. It adds its own interface, the Privacy Command Centre, nine themes and optional Tor private windows. Omrizu is a separate project: its releases and updates come from Omrizu, not from Mullvad or the Tor Project.</p></details>
+          <details class="faq-item" id="q4"><summary>Why does my computer warn me when I install Omrizu?</summary><p>Omrizu’s Windows and macOS programs are not yet signed by a recognised publisher, so Windows shows “Unknown publisher” and macOS asks you to confirm. Check the file’s SHA-256 against the value on this site before you continue, and continue only for files downloaded from Omrizu’s official release.</p></details>
+          <details class="faq-item" id="q5"><summary>Do my Firefox extensions work?</summary><p>Compatible extensions from Mozilla Add-ons work. Omrizu requires every add-on to carry Mozilla’s signature and refuses unsigned ones. Because Omrizu always browses privately, you may need to allow an extension to run in private windows.</p></details>
+          <details class="faq-item" id="q6"><summary>Where is my data stored?</summary><p>On your computer, in your Omrizu profile. History, cookies and site data are cleared when you close Omrizu; bookmarks and the settings you choose are kept. Omrizu has no account system and sends none of this to Omrizu.</p></details>
+          <details class="faq-item" id="q7"><summary>Does Omrizu collect anything about me?</summary><p>No product telemetry, usage analytics or installation tracking. About every 12 hours Omrizu asks whether a newer release exists, sending only the update channel, platform and version. Every connection the browser makes is listed in the Network Transparency statement.</p></details>
+          <details class="faq-item" id="q8"><summary>How do updates work?</summary><p>Omrizu tells you when an update is available and downloads it only after you agree. Before installing, the updater checks Omrizu’s release signature, the update channel and that the version is not older; a package that fails is refused. The Linux .deb is updated by your package manager instead.</p></details>
+          <details class="faq-item" id="q9"><summary>Is Omrizu free?</summary><p>Yes. Omrizu and its wallpapers are free to download. There are no ads and no paid tiers.</p></details>
+          <details class="faq-item" id="q10"><summary>Is there a version for Apple Silicon Macs, Android or iPhone?</summary><p>Not yet. Omrizu is available for Windows 11, Intel Macs and 64-bit Linux. The Intel build has not been tested on Apple Silicon.</p></details>
+        </div>
+        <p class="after-links"><a class="text-link" href="install.html">Installation and update guide <span aria-hidden="true">→</span></a> <a class="text-link" href="transparency.html">Transparency <span aria-hidden="true">→</span></a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="colophon">
+    <div class="shell">
+      <div class="colophon-top">
+        <div class="colophon-brand">
+          <a class="brand" href="index.html" aria-label="Omrizu home">
+            <img class="brand-mark" src="assets/passage.svg" width="36" height="36" alt="">
+            <img class="brand-word" src="assets/about-wordmark.svg" width="108" height="18" alt="">
+          </a>
+          <p class="colophon-motto">The most private data is the data that was never collected.</p>
+          <p class="colophon-tag">See clearly. Browse freely.</p>
+        </div>
+        <nav class="colophon-cols" aria-label="Footer">
+          <div>
+            <h2>Product</h2>
+            <a href="index.html#download">Download</a>
+            <a href="install.html">Install</a>
+            <a href="wallpapers.html">Wallpapers</a>
+            <a href="releases.html">Release history</a>
+            <a href="https://addons.mozilla.org/firefox/addon/omrizu-chibiguard/">ChibiGuard</a>
+          </div>
+          <div>
+            <h2>Privacy</h2>
+            <a href="transparency.html">Transparency</a>
+            <a href="roadmap.html">Status & roadmap</a>
+            <a href="website-privacy.html">Website privacy</a>
+            <a href="security.html">Report a security issue</a>
+          </div>
+          <div>
+            <h2>Project</h2>
+            <a href="about.html">About</a>
+            <a href="faq.html">FAQ</a>
+            <a href="https://updates.omrizu.com/help/update/">Update help</a>
+            <a href="https://github.com/omrizu/omrizu-updates">Releases on GitHub</a>
+          </div>
+        </nav>
+      </div>
+      <div class="colophon-bottom">
+        <p>This website has no analytics, cookies, forms or external resources. The server that hosts it sees your IP address, as any web server does; downloads come from GitHub, which sees it too.</p>
+        <p>Fonts: Space Grotesk, Tinos and Cousine (SIL Open Font License). <a href="assets/fonts/FONTS.txt">OFL</a></p>
+        <a class="to-top" href="#top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

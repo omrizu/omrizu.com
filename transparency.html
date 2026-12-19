@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#091423">
+  <meta name="description" content="What the Omrizu browser connects to on its own, and why.">
+  <title>Omrizu Network Transparency</title>
+  <link rel="alternate" type="application/atom+xml" title="Omrizu releases" href="feed.xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Omrizu">
+  <meta property="og:title" content="Omrizu Network Transparency">
+  <meta property="og:description" content="What the Omrizu browser connects to on its own, and why.">
+  <meta property="og:url" content="https://omrizu.com/transparency.html">
+  <meta property="og:image" content="https://omrizu.com/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="alternate" hreflang="en" href="transparency.html">
+  <link rel="alternate" hreflang="id" href="id/transparency.html">
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body class="page-transparency" id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="brand" href="index.html" aria-label="Omrizu home">
+        <img class="brand-mark" src="assets/passage.svg" width="36" height="36" alt="">
+        <img class="brand-word" src="assets/about-wordmark.svg" width="108" height="18" alt="">
+      </a>
+      <nav class="primary" aria-label="Main navigation">
+        <a href="index.html#privacy">Privacy</a>
+        <a href="index.html#features">Features</a>
+        <a href="install.html">Install</a>
+        <a href="wallpapers.html">Wallpapers</a>
+        <a href="transparency.html" aria-current="page">Transparency</a>
+        <a href="about.html">About</a>
+      </nav>
+      <div class="masthead-actions">
+        <nav class="lang" aria-label="Language">
+          <a href="transparency.html" hreflang="en" lang="en" aria-current="true">EN</a>
+          <a href="id/transparency.html" hreflang="id" lang="id">ID</a>
+        </nav>
+        <a class="btn btn-small" href="index.html#download">Download</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div class="surface-paper">
+      <div class="shell prose-shell">
+        <p class="banner">For Omrizu 153.9.0.9, updated 19 December 2026. The verification status at the end lists what has been tested so far.</p>
+        <article class="prose">
+<h1>Network Transparency</h1>
+<p><strong>The most private data is the data that was never collected.</strong></p>
+<p>At Omrizu, we believe privacy should be built into the technology you use, not offered as an optional setting.</p>
+<ul><li>No installation tracking.</li><li>No usage analytics.</li><li>No automatic crash-report uploads.</li><li>No advertising telemetry.</li><li>No product telemetry—even to our own servers.</li></ul>
+<p>Your browsing activity is not a product to be measured, monetised or sold.</p>
+<p>Privacy by architecture, not merely by configuration.</p>
+<h2>What Omrizu collects</h2>
+<p>Nothing. We do not count installations or users, and we do not receive crash reports or usage data. This page describes <strong>Omrizu's own policy</strong>.</p>
+<p>The only Omrizu service the browser contacts is its <strong>update check</strong>, which uses the update mechanism Firefox and Mullvad Browser already use:</p>
+<ul><li>About every 12 hours while Omrizu is running, the browser asks updates.omrizu.com whether a newer release exists. The request contains only the update channel, the operating system and processor type, and the installed Omrizu version. These are the same for every installation of that release.</li><li>An update is downloaded only after you agree. When the download finishes, Omrizu checks its size. Before anything is installed, the updater checks the Omrizu release signature, the update channel and that the version is not older; if any check fails, nothing is installed.</li><li>updates.omrizu.com is a static site hosted on GitHub Pages, and update packages are downloaded from GitHub. GitHub sees the IP address each request comes from and handles it under GitHub's privacy statement. <strong>Omrizu receives no access logs from GitHub.</strong> GitHub shows the project a running total of downloads for each update file, with no IP addresses or other details; we do not use it to identify anyone.</li><li>The Linux .deb package does not run this check. Your system's package manager (APT) asks Omrizu's signed repository, also hosted on GitHub, for new versions when it refreshes its package lists: when you run <code>sudo apt update</code>, or automatically if your system's software updater does so.</li></ul>
+<h2>What other services can see</h2>
+<p>A browser cannot work without talking to other computers. Apart from the websites you open, Omrizu makes the connections below <strong>on its own</strong>. They are not telemetry: none of them sends an account, a device ID, an installation ID or usage measurements. But they still have privacy implications, and you should know what they are:</p>
+<ul><li><strong>Services see the IP address your connection comes from.</strong> On a direct connection, that is your own IP address, which can reveal your approximate location and your internet provider. If you use a VPN or a proxy, services usually see the VPN's or proxy's address instead, and the VPN or proxy operator can see your own. In a private window with Tor, websites see the address of a Tor exit relay.</li><li><strong>Some of these connections relate to your browsing.</strong> Your DNS resolver can learn the names of sites you visit, and a certificate authority can learn which of its certificates you are checking.</li><li><strong>Each service handles data under its own policy, not ours.</strong> We choose services carefully, but we do not control what they log or keep.</li></ul>
+<div class="table-scroll"><table><thead><tr><th scope="col">Connection</th><th scope="col">Who receives it</th><th scope="col">Why</th><th scope="col">What it receives</th><th scope="col">Your choices</th></tr></thead><tbody><tr><th scope="row">Encrypted DNS</th><td>Quad9 (a Swiss non-profit)</td><td>Turn website names into addresses without showing them to your local network</td><td>The IP address your connection comes from and <strong>the names of sites you visit in ordinary windows</strong> (and the names that pages load from). Names looked up recently can be answered from the browser's memory without a new request. In a private window with Tor, names are resolved through Tor instead</td><td>Choose another provider, including your own local DNS server. Turning encrypted DNS off shows the names to your network instead</td></tr><tr><th scope="row">Certificate revocation checks (OCSP)</th><td>The certificate authority that issued a website's certificate</td><td>Check that the site's certificate has not been revoked</td><td>The IP address your connection comes from and a reference to that certificate, which can indicate <strong>which site you are opening</strong>. How these checks behave in Tor windows has not yet been observed</td><td>The check can be turned off in Certificates settings, but this weakens protection against revoked certificates</td></tr><tr><th scope="row">Add-on updates</th><td>Mozilla's add-ons service (addons.mozilla.org)</td><td>Keep uBlock Origin, NoScript and any add-on you install up to date with security fixes</td><td>The IP address your connection comes from and, for each installed add-on, its ID, together with the browser's application ID and version (the shortened request below). This reveals <strong>which add-ons you have installed</strong></td><td>Turn automatic add-on updates off (you then miss security fixes)</td></tr><tr><th scope="row">Blocking-list updates</th><td>Hosts of uBlock Origin's lists (jsDelivr, GitHub, Cloudflare, GitLab and list authors)</td><td>Keep ad, tracker and malware blocking current</td><td>The IP address your connection comes from and a request for a public list file</td><td>Turn list updates off in uBlock Origin</td></tr><tr><th scope="row">Omrizu update check (macOS, Windows, Linux .tar.xz)</th><td>updates.omrizu.com, hosted on GitHub Pages; update packages from GitHub</td><td>Find out whether a newer Omrizu release exists; download it after you agree</td><td>The IP address your connection comes from, and the update channel, operating system and processor type, and Omrizu version (the same for every installation of that release)</td><td>On Linux, use the .deb edition, which leaves updates to your package manager. An administrator can turn update checks off with the DisableAppUpdate policy; you then miss security updates</td></tr><tr><th scope="row">Linux package updates (.deb)</th><td>Omrizu's APT repository on GitHub, contacted by your system's package manager, not by the browser</td><td>Deliver signed Omrizu updates through your package manager</td><td>The IP address your connection comes from, requests for the public repository index and package files, and APT's own identification (its version)</td><td>Set <code>Enabled: no</code> in /etc/apt/sources.list.d/omrizu.sources to stop receiving Omrizu updates through APT</td></tr><tr><th scope="row">Tor, only when you open a private window with Tor</th><td>Relays of the Tor network</td><td>Make it harder for the sites you open in that window to learn your IP address</td><td>By design, the first relay sees your IP address but not the sites, and the exit relay sees the sites but not your IP address. Tor reduces these risks but cannot remove them: for example, what you type or sign in with can still identify you</td><td>Tor never starts unless you open such a window</td></tr></tbody></table></div>
+<p>Omrizu shortens the add-on update request to the minimum that addons.mozilla.org needs (each add-on's ID, and the browser's name and version). Testing showed the shorter request still delivers signed, compatible updates.</p>
+<h2>What Omrizu removed</h2>
+<p>Omrizu either removed the following in the program code or left them out of the build. They are not just hidden behind a setting:</p>
+<ul><li>Mozilla telemetry and Glean;</li><li>the installer and uninstaller pings, and installation attribution;</li><li>crash-report uploads;</li><li>studies and experiments;</li><li>sponsored content;</li><li>usage reporting;</li><li>fingerprinting measurement pings;</li><li>privacy-preserving measurement (DAP).</li></ul>
+<h2>How this is checked</h2>
+<ul><li><strong>Source:</strong> every build is checked by an automated gate that fails if any of these removals is missing, or if a connection's request changes from what was reviewed.</li><li><strong>Runtime:</strong> the browser is started on a fresh test profile, and every connection it makes is recorded and compared with the register. This covers the request contents as well as the destination. We check what Omrizu sends on its own, and keep it separate from what websites you open send.</li><li><strong>Never from users:</strong> these checks run on our test machines only. No data from real users is ever collected for them.</li><li><strong>Limits:</strong> A test shows only what happened during that test, which is why the source checks and the register exist too. No browser can promise complete anonymity or privacy. Websites you visit, and the services above, still receive what is described here.</li></ul>
+<h2>Verification status</h2>
+<div class="table-scroll"><table><thead><tr><th scope="col">Platform</th><th scope="col">Source and package checks</th><th scope="col">Runtime observation</th></tr></thead><tbody><tr><th scope="row">macOS (Intel)</th><td>Candidate X2: passed</td><td>Candidate X2: first launch, warm start, normal and private browsing, idle, visiting two websites. All connections matched the register</td></tr><tr><th scope="row">Linux (x86-64)</th><td>Candidate X2: passed</td><td>Candidate X2 (test virtual machine): the same scenarios. All connections matched the register</td></tr><tr><th scope="row">Windows (x86-64)</th><td>Candidate X2: passed</td><td>Pending (owner test)</td></tr></tbody></table></div>
+<p>Updates (153.9.0.7 to 153.9.0.9): on macOS and Linux, live tests updated earlier releases to the published release from updates.omrizu.com and GitHub, after the user's agreement only; on Debian 13, APT installed and verified Omrizu from the live signed repository. Windows: the owner's tests updated a copy outside Program Files to 153.9.0.8, and, for 153.9.0.9, an installation in Program Files with an administrator account, through the Windows permission prompt; tampered, unsigned, wrongly signed, wrong-channel and older packages were refused. Tests with a standard (non-administrator) Windows account and a standard macOS account are still outstanding.</p>
+<p>Not yet observed in the register's runtime scenarios: installation, upgrade and uninstall traffic, and Tor windows. The full scenario matrix is still outstanding.</p>
+<p>The technical register lists every connection with its source references and evidence. It is <code>NTR.md</code> in the Omrizu source.</p>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="colophon">
+    <div class="shell">
+      <div class="colophon-top">
+        <div class="colophon-brand">
+          <a class="brand" href="index.html" aria-label="Omrizu home">
+            <img class="brand-mark" src="assets/passage.svg" width="36" height="36" alt="">
+            <img class="brand-word" src="assets/about-wordmark.svg" width="108" height="18" alt="">
+          </a>
+          <p class="colophon-motto">The most private data is the data that was never collected.</p>
+          <p class="colophon-tag">See clearly. Browse freely.</p>
+        </div>
+        <nav class="colophon-cols" aria-label="Footer">
+          <div>
+            <h2>Product</h2>
+            <a href="index.html#download">Download</a>
+            <a href="install.html">Install</a>
+            <a href="wallpapers.html">Wallpapers</a>
+            <a href="releases.html">Release history</a>
+            <a href="https://addons.mozilla.org/firefox/addon/omrizu-chibiguard/">ChibiGuard</a>
+          </div>
+          <div>
+            <h2>Privacy</h2>
+            <a href="transparency.html">Transparency</a>
+            <a href="roadmap.html">Status & roadmap</a>
+            <a href="website-privacy.html">Website privacy</a>
+            <a href="security.html">Report a security issue</a>
+          </div>
+          <div>
+            <h2>Project</h2>
+            <a href="about.html">About</a>
+            <a href="faq.html">FAQ</a>
+            <a href="https://updates.omrizu.com/help/update/">Update help</a>
+            <a href="https://github.com/omrizu/omrizu-updates">Releases on GitHub</a>
+          </div>
+        </nav>
+      </div>
+      <div class="colophon-bottom">
+        <p>This website has no analytics, cookies, forms or external resources. The server that hosts it sees your IP address, as any web server does; downloads come from GitHub, which sees it too.</p>
+        <p>Fonts: Space Grotesk, Tinos and Cousine (SIL Open Font License). <a href="assets/fonts/FONTS.txt">OFL</a></p>
+        <a class="to-top" href="#top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

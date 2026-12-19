@@ -1,0 +1,5 @@
+Contact: mailto:arizu@tuta.io
+Expires: 2027-12-19T00:00:00Z
+Preferred-Languages: en, id
+Canonical: https://omrizu.com/.well-known/security.txt
+Policy: https://omrizu.com/security.html
