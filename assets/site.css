@@ -502,6 +502,7 @@ section[class*="surface-"] { padding-block: var(--section); position: relative; 
 .ahead h3 { font: 500 1.3rem/1.25 var(--display); letter-spacing: -.015em; margin-bottom: 10px; }
 .ahead p { color: var(--on-paper-muted); font-size: .97rem; }
 .ahead #donate { padding: 24px 26px; border-radius: 16px; background: var(--paper-2); }
+.donate-action { margin-top: 18px; }
 .donate-note { margin-top: 14px; font-size: .86rem; color: var(--on-paper-muted); }
 
 @media (max-width: 1060px) {
