@@ -71,9 +71,10 @@
           <a href="#windows">2. Windows 11</a>
           <a href="#macos">3. macOS Intel</a>
           <a href="#linux">4. Linux</a>
-          <a href="#updating">5. Memperbarui</a>
-          <a href="#manual">6. Peningkatan manual satu kali</a>
-          <a href="#failed">7. Jika pembaruan gagal</a>
+          <a href="#android">5. Android (beta)</a>
+          <a href="#updating">6. Memperbarui</a>
+          <a href="#manual">7. Peningkatan manual satu kali</a>
+          <a href="#failed">8. Jika pembaruan gagal</a>
           <a class="btn btn-dark btn-small" href="index.html#download">Kembali ke unduhan</a>
         </nav>
         <div class="guide-body">
@@ -83,13 +84,15 @@
             <div class="cmd"><p class="cmd-label">Windows (PowerShell)</p><pre><code>Get-FileHash .\omrizu-windows-x86_64-153.9.0.9-setup.exe</code></pre></div>
             <div class="cmd"><p class="cmd-label">macOS (Terminal)</p><pre><code>shasum -a 256 omrizu-macos-x86_64-153.9.0.9.dmg</code></pre></div>
             <div class="cmd"><p class="cmd-label">Linux</p><pre><code>sha256sum omrizu_153.9.0-1omrizu17_amd64.deb
-sha256sum omrizu-linux-x86_64-153.9.0.9.tar.xz</code></pre></div>
+sha256sum omrizu-linux-x86_64-153.9.0.9.tar.xz
+sha256sum omrizu-android-arm64-1.0-beta.1.apk</code></pre></div>
             <table class="sums">
               <tbody>
                 <tr><th scope="row"><code>omrizu-windows-x86_64-153.9.0.9-setup.exe</code></th><td><code>10ed7927e3700374c8d9fe60c15edd540b825b88caf01fff2f05956961305b7b</code></td></tr>
                 <tr><th scope="row"><code>omrizu-macos-x86_64-153.9.0.9.dmg</code></th><td><code>472a98e77a9c31781d894a379476a159c0b592dd57a7f0ed827330069af79bbf</code></td></tr>
                 <tr><th scope="row"><code>omrizu_153.9.0-1omrizu17_amd64.deb</code></th><td><code>ff21921724274a530f4860b7fadd3e9d005c976cbb4a6f4ae0bc0e779930fbde</code></td></tr>
                 <tr><th scope="row"><code>omrizu-linux-x86_64-153.9.0.9.tar.xz</code></th><td><code>715038716c9d15e64a90a6c4c24383b04dedf7d82ffb70d68c6af4a38d2629c0</code></td></tr>
+                <tr><th scope="row"><code>omrizu-android-arm64-1.0-beta.1.apk</code></th><td><code>5cfa30516bc20d6d8126da8dc15e0c27a4b49876a9f794652970ed7e6bfa187f</code></td></tr>
               </tbody>
             </table>
             <p class="callout">Jika nilainya berbeda, hapus berkas dan unduh lagi dari rilis resmi. Jangan pernah membuka berkas yang checksum-nya tidak cocok.</p>
@@ -138,8 +141,21 @@ gpg --verify SHA256SUMS.asc</code></pre></div>
             <p class="btn-row"><a class="btn btn-dark" href="https://github.com/omrizu/omrizu-updates/releases/download/apt/omrizu_153.9.0-1omrizu17_amd64.deb">Unduh .deb</a> <a class="btn btn-outline" href="https://github.com/omrizu/omrizu-updates/releases/download/153.9.0.9/omrizu-linux-x86_64-153.9.0.9.tar.xz">Arsip .tar.xz</a></p>
           </section>
 
+          <section id="android" class="guide-section">
+            <h2>5. Android (beta)</h2>
+            <ol class="numbered">
+              <li>Unduh <code>omrizu-android-arm64-1.0-beta.1.apk</code> di ponsel Anda. Untuk memeriksa SHA-256-nya terlebih dahulu, unduh di komputer, periksa di sana, lalu salin ke ponsel.</li>
+              <li>Buka berkasnya. Android menanyakan apakah aplikasi yang Anda pakai untuk mengunduh boleh memasang aplikasi; izinkan untuk pemasangan ini, dan matikan lagi setelahnya jika mau.</li>
+              <li>Omrizu untuk Android belum memperbarui dirinya sendiri. Saat versi baru diumumkan di sini, pasang di atas versi lama: markah dan pengaturan Anda tetap tersimpan. Android hanya menerima versi baru jika ditandatangani dengan kunci Omrizu yang sama, sehingga salinan yang diubah tidak dapat menggantikan aplikasinya.</li>
+            </ol>
+            <p>Sertifikat penandatanganan Android Omrizu (SHA-256):</p>
+            <div class="cmd"><pre><code>8201063d5eba1b26843cd9082b843e13e1b49071c5fb3ea4ada3b7417b264bcd</code></pre></div>
+            <p class="callout">Mulai 2027, Google berencana mewajibkan aplikasi yang dipasang di ponsel Android bersertifikat berasal dari pengembang terdaftar. Omrizu tidak terdaftar, sehingga sejak saat itu Android mungkin meminta langkah konfirmasi tambahan sebelum memasang atau memperbaruinya.</p>
+            <p><a class="btn btn-dark" href="https://github.com/omrizu/omrizu-updates/releases/download/android-1.0-beta.1/omrizu-android-arm64-1.0-beta.1.apk">Unduh untuk Android</a></p>
+          </section>
+
           <section id="updating" class="guide-section">
-            <h2>5. Memperbarui</h2>
+            <h2>6. Memperbarui</h2>
             <p>Omrizu memeriksa pembaruan dan bertanya sebelum mengunduh. Saat Anda memilih <strong>Mulai ulang untuk memutakhirkan Omrizu</strong>, pembaru memverifikasi paket sebelum memasangnya.</p>
             <ul class="plain">
               <li><strong>Windows:</strong> Windows lalu meminta izin untuk <code>C:\Program Files\Omrizu\updater.exe</code>. Setujui hanya permintaan yang muncul tepat setelah Anda memilih memperbarui. Menolak itu aman dan tidak mengubah apa pun.</li>
@@ -149,13 +165,13 @@ gpg --verify SHA256SUMS.asc</code></pre></div>
           </section>
 
           <section id="manual" class="guide-section">
-            <h2>6. Peningkatan manual satu kali</h2>
+            <h2>7. Peningkatan manual satu kali</h2>
             <p>Instalasi Windows versi 153.9.0.8 atau lebih lama di Program Files tidak dapat memperbarui dirinya ke 153.9.0.9. Pasang 153.9.0.9 sekali dengan penginstal; profil Anda tetap tersimpan. Pembaruan berikutnya berjalan seperti dijelaskan di atas.</p>
             <p>Instalasi Linux .deb versi 153.9.0.7 atau lebih lama: pasang .deb terbaru sekali; pembaruan berikutnya datang melalui APT.</p>
           </section>
 
           <section id="failed" class="guide-section">
-            <h2>7. Jika pembaruan gagal</h2>
+            <h2>8. Jika pembaruan gagal</h2>
             <p>Omrizu menautkan ke halaman bantuan pembaruan, yang menjelaskan penyebabnya dan cara memperbarui dengan aman. Jika pemeriksaan gagal, tidak ada yang dipasang.</p>
             <p><a class="text-link" href="https://updates.omrizu.com/help/update/">Buka halaman bantuan pembaruan <span aria-hidden="true">→</span></a></p>
           </section>
