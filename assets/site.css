@@ -460,7 +460,7 @@ section[class*="surface-"] { padding-block: var(--section); position: relative; 
 .chibi-limit { color: var(--on-paper-muted); font-size: .95rem; max-width: 60ch; padding-left: 16px; border-left: 2px solid var(--teal-deep); }
 
 /* status summary on the home page */
-.status-chips { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin-top: clamp(36px, 5vw, 56px); }
+.status-chips { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: clamp(36px, 5vw, 56px); }
 .status-chips > div { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; padding: 20px; border-radius: 14px; background: rgba(237, 242, 245, .035); border: 1px solid rgba(237, 242, 245, .08); }
 .status-chips dt { font: 500 1.02rem/1.3 var(--display); letter-spacing: -.01em; }
 .status-chips .pill { align-self: flex-start; }
@@ -506,7 +506,7 @@ section[class*="surface-"] { padding-block: var(--section); position: relative; 
 .donate-note { margin-top: 14px; font-size: .86rem; color: var(--on-paper-muted); }
 
 @media (max-width: 1060px) {
-  .status-chips { grid-template-columns: repeat(3, 1fr); }
+  .status-chips { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 900px) {
   .pillars, .ahead, .person-notes, .built-on, .built-on dl, .person-grid, .chibi-grid { grid-template-columns: 1fr; }
