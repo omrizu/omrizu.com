@@ -86,14 +86,14 @@
             <div class="cmd"><p class="cmd-label">macOS (Terminal)</p><pre><code>shasum -a 256 omrizu-macos-x86_64-153.9.0.9.dmg</code></pre></div>
             <div class="cmd"><p class="cmd-label">Linux</p><pre><code>sha256sum omrizu_153.9.0-1omrizu17_amd64.deb
 sha256sum omrizu-linux-x86_64-153.9.0.9.tar.xz
-sha256sum omrizu-android-arm64-1.0-beta.2.apk</code></pre></div>
+sha256sum omrizu-android-arm64-1.0-beta.3.apk</code></pre></div>
             <table class="sums">
               <tbody>
                 <tr><th scope="row"><code>omrizu-windows-x86_64-153.9.0.9-setup.exe</code></th><td><code>10ed7927e3700374c8d9fe60c15edd540b825b88caf01fff2f05956961305b7b</code></td></tr>
                 <tr><th scope="row"><code>omrizu-macos-x86_64-153.9.0.9.dmg</code></th><td><code>472a98e77a9c31781d894a379476a159c0b592dd57a7f0ed827330069af79bbf</code></td></tr>
                 <tr><th scope="row"><code>omrizu_153.9.0-1omrizu17_amd64.deb</code></th><td><code>ff21921724274a530f4860b7fadd3e9d005c976cbb4a6f4ae0bc0e779930fbde</code></td></tr>
                 <tr><th scope="row"><code>omrizu-linux-x86_64-153.9.0.9.tar.xz</code></th><td><code>715038716c9d15e64a90a6c4c24383b04dedf7d82ffb70d68c6af4a38d2629c0</code></td></tr>
-                <tr><th scope="row"><code>omrizu-android-arm64-1.0-beta.2.apk</code></th><td><code>e1c43541d3e8da0831fca22af9ec306c184e1c28805ed976a650523fc5d8bebc</code></td></tr>
+                <tr><th scope="row"><code>omrizu-android-arm64-1.0-beta.3.apk</code></th><td><code>229f49dc416bf369cfcc550168b995a2e80cdc074c3fd42dfd6b51630b7281df</code></td></tr>
               </tbody>
             </table>
             <p class="callout">Jika nilainya berbeda, hapus berkas dan unduh lagi dari rilis resmi. Jangan pernah membuka berkas yang checksum-nya tidak cocok.</p>
@@ -145,7 +145,7 @@ gpg --verify SHA256SUMS.asc</code></pre></div>
           <section id="android" class="guide-section">
             <h2>5. Android (beta)</h2>
             <ol class="numbered">
-              <li>Unduh <code>omrizu-android-arm64-1.0-beta.2.apk</code> di ponsel Anda. Untuk memeriksa SHA-256-nya terlebih dahulu, unduh di komputer, periksa di sana, lalu salin ke ponsel.</li>
+              <li>Unduh <code>omrizu-android-arm64-1.0-beta.3.apk</code> di ponsel Anda. Untuk memeriksa SHA-256-nya terlebih dahulu, unduh di komputer, periksa di sana, lalu salin ke ponsel.</li>
               <li>Buka berkasnya. Android menanyakan apakah aplikasi yang Anda pakai untuk mengunduh boleh memasang aplikasi; izinkan untuk pemasangan ini, dan matikan lagi setelahnya jika mau.</li>
               <li>Google Play Protect mungkin menampilkan <strong>pemindaian aplikasi disarankan</strong>, karena belum pernah melihat Omrizu. Untuk berkas yang SHA-256-nya cocok, kedua pilihan aman: <strong>pindai aplikasi</strong> mengirim aplikasi ke Google untuk dipindai; <strong>detail lainnya → pasang tanpa memindai</strong> memasangnya tanpa mengirimnya.</li>
               <li>Omrizu untuk Android belum memperbarui dirinya sendiri. Saat versi baru diumumkan di sini, pasang di atas versi lama: markah dan pengaturan Anda tetap tersimpan. Android hanya menerima versi baru jika ditandatangani dengan kunci Omrizu yang sama, sehingga salinan yang diubah tidak dapat menggantikan aplikasinya.</li>
@@ -154,7 +154,7 @@ gpg --verify SHA256SUMS.asc</code></pre></div>
             <p>Sertifikat penandatanganan Android Omrizu (SHA-256):</p>
             <div class="cmd"><pre><code>8201063d5eba1b26843cd9082b843e13e1b49071c5fb3ea4ada3b7417b264bcd</code></pre></div>
             <p class="callout">Mulai 2027, Google berencana mewajibkan aplikasi yang dipasang di ponsel Android bersertifikat berasal dari pengembang terdaftar. Omrizu tidak terdaftar, sehingga sejak saat itu Android mungkin meminta langkah konfirmasi tambahan sebelum memasang atau memperbaruinya.</p>
-            <p><a class="btn btn-dark" href="https://github.com/omrizu/omrizu-updates/releases/download/android-1.0-beta.2/omrizu-android-arm64-1.0-beta.2.apk">Unduh untuk Android</a></p>
+            <p><a class="btn btn-dark" href="https://github.com/omrizu/omrizu-updates/releases/download/android-1.0-beta.3/omrizu-android-arm64-1.0-beta.3.apk">Unduh untuk Android</a></p>
           </section>
 
           <section id="updating" class="guide-section">

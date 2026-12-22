@@ -86,14 +86,14 @@
             <div class="cmd"><p class="cmd-label">macOS (Terminal)</p><pre><code>shasum -a 256 omrizu-macos-x86_64-153.9.0.9.dmg</code></pre></div>
             <div class="cmd"><p class="cmd-label">Linux</p><pre><code>sha256sum omrizu_153.9.0-1omrizu17_amd64.deb
 sha256sum omrizu-linux-x86_64-153.9.0.9.tar.xz
-sha256sum omrizu-android-arm64-1.0-beta.2.apk</code></pre></div>
+sha256sum omrizu-android-arm64-1.0-beta.3.apk</code></pre></div>
             <table class="sums">
               <tbody>
                 <tr><th scope="row"><code>omrizu-windows-x86_64-153.9.0.9-setup.exe</code></th><td><code>10ed7927e3700374c8d9fe60c15edd540b825b88caf01fff2f05956961305b7b</code></td></tr>
                 <tr><th scope="row"><code>omrizu-macos-x86_64-153.9.0.9.dmg</code></th><td><code>472a98e77a9c31781d894a379476a159c0b592dd57a7f0ed827330069af79bbf</code></td></tr>
                 <tr><th scope="row"><code>omrizu_153.9.0-1omrizu17_amd64.deb</code></th><td><code>ff21921724274a530f4860b7fadd3e9d005c976cbb4a6f4ae0bc0e779930fbde</code></td></tr>
                 <tr><th scope="row"><code>omrizu-linux-x86_64-153.9.0.9.tar.xz</code></th><td><code>715038716c9d15e64a90a6c4c24383b04dedf7d82ffb70d68c6af4a38d2629c0</code></td></tr>
-                <tr><th scope="row"><code>omrizu-android-arm64-1.0-beta.2.apk</code></th><td><code>e1c43541d3e8da0831fca22af9ec306c184e1c28805ed976a650523fc5d8bebc</code></td></tr>
+                <tr><th scope="row"><code>omrizu-android-arm64-1.0-beta.3.apk</code></th><td><code>229f49dc416bf369cfcc550168b995a2e80cdc074c3fd42dfd6b51630b7281df</code></td></tr>
               </tbody>
             </table>
             <p class="callout">If the values differ, delete the file and download it again from the official release. Never open a file whose checksum does not match.</p>
@@ -145,7 +145,7 @@ gpg --verify SHA256SUMS.asc</code></pre></div>
           <section id="android" class="guide-section">
             <h2>5. Android (beta)</h2>
             <ol class="numbered">
-              <li>Download <code>omrizu-android-arm64-1.0-beta.2.apk</code> on your phone. To check its SHA-256 first, download it on a computer, check it there, then copy it to the phone.</li>
+              <li>Download <code>omrizu-android-arm64-1.0-beta.3.apk</code> on your phone. To check its SHA-256 first, download it on a computer, check it there, then copy it to the phone.</li>
               <li>Open the file. Android asks whether the app you downloaded it with may install apps; allow it for this install, and turn it off again afterwards if you like.</li>
               <li>Google Play Protect may say <strong>App scan recommended</strong>, because it has not seen Omrizu before. For a file whose SHA-256 matched, either choice is safe: <strong>Scan app</strong> sends the app to Google for a scan; <strong>More details → Install without scanning</strong> installs it without sending it.</li>
               <li>Omrizu for Android does not update itself yet. When a new version is announced here, install it over the old one: your bookmarks and settings are kept. Android only accepts the new version if it is signed with the same Omrizu key, so an altered copy cannot replace the app.</li>
@@ -154,7 +154,7 @@ gpg --verify SHA256SUMS.asc</code></pre></div>
             <p>Omrizu’s Android signing certificate (SHA-256):</p>
             <div class="cmd"><pre><code>8201063d5eba1b26843cd9082b843e13e1b49071c5fb3ea4ada3b7417b264bcd</code></pre></div>
             <p class="callout">From 2027, Google plans to require that apps installed on certified Android phones come from registered developers. Omrizu is not registered, so from then on Android may ask for extra confirmation steps before installing or updating it.</p>
-            <p><a class="btn btn-dark" href="https://github.com/omrizu/omrizu-updates/releases/download/android-1.0-beta.2/omrizu-android-arm64-1.0-beta.2.apk">Download for Android</a></p>
+            <p><a class="btn btn-dark" href="https://github.com/omrizu/omrizu-updates/releases/download/android-1.0-beta.3/omrizu-android-arm64-1.0-beta.3.apk">Download for Android</a></p>
           </section>
 
           <section id="updating" class="guide-section">
