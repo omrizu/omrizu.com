@@ -452,6 +452,9 @@ section[class*="surface-"] { padding-block: var(--section); position: relative; 
 .download-foot { margin: 40px auto 0; text-align: center; justify-items: center; }
 .download-foot .warn { display: inline-block; text-align: left; max-width: 70ch; }
 .download-links { justify-content: center; }
+.donate { margin: 18px auto 0; max-width: 60ch; color: var(--on-ink-muted); }
+.donate strong { color: var(--on-ink); font-weight: 600; }
+.donate .heart { display: inline-block; vertical-align: -2px; fill: #ff6b8a; }
 
 /* ChibiGuard: compact */
 .chibi-grid { grid-template-columns: minmax(220px, .7fr) 1.6fr; }
