@@ -5,7 +5,15 @@
   <link rel="self" href="https://omrizu.com/id/feed.xml"/>
   <link rel="alternate" href="https://omrizu.com/id/releases.html"/>
   <author><name>Omrizu</name></author>
-  <updated>2026-12-19T00:00:00Z</updated>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <entry>
+    <title>Omrizu 153.9.0.11</title>
+    <id>tag:omrizu.com,2026:release-153.9.0.11-id</id>
+    <link rel="alternate" href="https://omrizu.com/id/releases.html#v153.9.0.11"/>
+    <link rel="related" href="https://github.com/omrizu/omrizu-updates/releases/tag/153.9.0.11"/>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Menutup jendela peramban terakhir kini juga menutup Pengaturan.&lt;/li&gt;&lt;li&gt;Pengaturan → Ekstensi: Jelajahi Pengaya Firefox kini berupa tombol dan selalu terbuka di jendela biasa di depan, tidak pernah di jendela Tor atau di belakang Pengaturan.&lt;/li&gt;&lt;li&gt;Tentang yang dibuka dari Pengaturan tetap bersama jendela Pengaturan dan tidak lagi menyembunyikannya.&lt;/li&gt;&lt;li&gt;Bahasa: bahasa Indonesia ditampilkan sebagai “Bahasa Indonesia”; bahasa Inggris (Britania Raya) tidak lagi tersedia.&lt;/li&gt;&lt;li&gt;Data keamanan diperbarui: daftar pencabutan sertifikat, daftar blokir pengaya, dan sertifikat perantara.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>Omrizu 153.9.0.9</title>
     <id>tag:omrizu.com,2026:release-153.9.0.9-id</id>
