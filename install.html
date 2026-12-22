@@ -74,6 +74,7 @@
           <a href="#android">5. Android (beta)</a>
           <a href="#updating">6. Updating</a>
           <a href="#manual">7. One-time manual upgrades</a>
+          <a href="#source">Source code</a>
           <a href="#failed">8. If an update fails</a>
           <a class="btn btn-dark btn-small" href="index.html#download">Back to downloads</a>
         </nav>
@@ -149,6 +150,7 @@ gpg --verify SHA256SUMS.asc</code></pre></div>
               <li>Google Play Protect may say <strong>App scan recommended</strong>, because it has not seen Omrizu before. For a file whose SHA-256 matched, either choice is safe: <strong>Scan app</strong> sends the app to Google for a scan; <strong>More details → Install without scanning</strong> installs it without sending it.</li>
               <li>Omrizu for Android does not update itself yet. When a new version is announced here, install it over the old one: your bookmarks and settings are kept. Android only accepts the new version if it is signed with the same Omrizu key, so an altered copy cannot replace the app.</li>
             </ol>
+            <p>To be told about new versions automatically, you can use <a class="text-link" href="https://github.com/ImranR98/Obtainium">Obtainium</a>, a free app that watches releases on GitHub. In Obtainium, tap <b>Add app</b>, enter <code>https://github.com/omrizu/omrizu-updates</code>, turn on <b>Include prereleases</b> and set <b>Filter release titles by regular expression</b> to <code>Android</code>. Obtainium checks GitHub only; Omrizu itself still makes no update checks.</p>
             <p>Omrizu’s Android signing certificate (SHA-256):</p>
             <div class="cmd"><pre><code>8201063d5eba1b26843cd9082b843e13e1b49071c5fb3ea4ada3b7417b264bcd</code></pre></div>
             <p class="callout">From 2027, Google plans to require that apps installed on certified Android phones come from registered developers. Omrizu is not registered, so from then on Android may ask for extra confirmation steps before installing or updating it.</p>
@@ -169,6 +171,12 @@ gpg --verify SHA256SUMS.asc</code></pre></div>
             <h2>7. One-time manual upgrades</h2>
             <p>Windows installations of 153.9.0.8 or earlier in Program Files cannot update themselves to 153.9.0.9. Install 153.9.0.9 once with the installer; your profile is kept. Later updates work as described above.</p>
             <p>Linux .deb installations of 153.9.0.7 or earlier: install the current .deb once; later updates arrive through APT.</p>
+          </section>
+
+          <section id="source" class="guide-section">
+            <h2>Source code</h2>
+            <p>Omrizu is free software. Each release on GitHub carries the complete source it was built from, as a file ending in <code>-source.tar</code>: the browser (Firefox ESR with the Mullvad Browser and Omrizu changes, MPL-2.0), the exact source of the bundled add-ons and the build settings. Start with <code>SOURCE-NOTICE.txt</code> inside.</p>
+            <p><a class="text-link" href="https://github.com/omrizu/omrizu-updates">Releases on GitHub <span aria-hidden="true">→</span></a></p>
           </section>
 
           <section id="failed" class="guide-section">
@@ -214,6 +222,7 @@ gpg --verify SHA256SUMS.asc</code></pre></div>
             <a href="faq.html">FAQ</a>
             <a href="https://updates.omrizu.com/help/update/">Update help</a>
             <a href="https://github.com/omrizu/omrizu-updates">Releases on GitHub</a>
+            <a href="install.html#source">Source code</a>
             <a href="https://ko-fi.com/omrizu">Support Omrizu</a>
           </div>
         </nav>

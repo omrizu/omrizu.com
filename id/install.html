@@ -74,6 +74,7 @@
           <a href="#android">5. Android (beta)</a>
           <a href="#updating">6. Memperbarui</a>
           <a href="#manual">7. Peningkatan manual satu kali</a>
+          <a href="#source">Kode sumber</a>
           <a href="#failed">8. Jika pembaruan gagal</a>
           <a class="btn btn-dark btn-small" href="index.html#download">Kembali ke unduhan</a>
         </nav>
@@ -149,6 +150,7 @@ gpg --verify SHA256SUMS.asc</code></pre></div>
               <li>Google Play Protect mungkin menampilkan <strong>pemindaian aplikasi disarankan</strong>, karena belum pernah melihat Omrizu. Untuk berkas yang SHA-256-nya cocok, kedua pilihan aman: <strong>pindai aplikasi</strong> mengirim aplikasi ke Google untuk dipindai; <strong>detail lainnya → pasang tanpa memindai</strong> memasangnya tanpa mengirimnya.</li>
               <li>Omrizu untuk Android belum memperbarui dirinya sendiri. Saat versi baru diumumkan di sini, pasang di atas versi lama: markah dan pengaturan Anda tetap tersimpan. Android hanya menerima versi baru jika ditandatangani dengan kunci Omrizu yang sama, sehingga salinan yang diubah tidak dapat menggantikan aplikasinya.</li>
             </ol>
+            <p>Untuk mendapat pemberitahuan versi baru secara otomatis, Anda dapat memakai <a class="text-link" href="https://github.com/ImranR98/Obtainium">Obtainium</a>, aplikasi gratis yang memantau rilis di GitHub. Di Obtainium, ketuk <b>Add app</b>, masukkan <code>https://github.com/omrizu/omrizu-updates</code>, nyalakan <b>Include prereleases</b>, lalu isi <b>Filter release titles by regular expression</b> dengan <code>Android</code>. Obtainium hanya memeriksa GitHub; Omrizu sendiri tetap tidak memeriksa pembaruan.</p>
             <p>Sertifikat penandatanganan Android Omrizu (SHA-256):</p>
             <div class="cmd"><pre><code>8201063d5eba1b26843cd9082b843e13e1b49071c5fb3ea4ada3b7417b264bcd</code></pre></div>
             <p class="callout">Mulai 2027, Google berencana mewajibkan aplikasi yang dipasang di ponsel Android bersertifikat berasal dari pengembang terdaftar. Omrizu tidak terdaftar, sehingga sejak saat itu Android mungkin meminta langkah konfirmasi tambahan sebelum memasang atau memperbaruinya.</p>
@@ -169,6 +171,12 @@ gpg --verify SHA256SUMS.asc</code></pre></div>
             <h2>7. Peningkatan manual satu kali</h2>
             <p>Instalasi Windows versi 153.9.0.8 atau lebih lama di Program Files tidak dapat memperbarui dirinya ke 153.9.0.9. Pasang 153.9.0.9 sekali dengan penginstal; profil Anda tetap tersimpan. Pembaruan berikutnya berjalan seperti dijelaskan di atas.</p>
             <p>Instalasi Linux .deb versi 153.9.0.7 atau lebih lama: pasang .deb terbaru sekali; pembaruan berikutnya datang melalui APT.</p>
+          </section>
+
+          <section id="source" class="guide-section">
+            <h2>Kode sumber</h2>
+            <p>Omrizu adalah perangkat lunak bebas. Setiap rilis di GitHub menyertakan seluruh kode sumber yang dipakai untuk membangunnya, sebagai berkas yang berakhiran <code>-source.tar</code>: perambannya (Firefox ESR dengan perubahan Mullvad Browser dan Omrizu, MPL-2.0), kode sumber persis dari pengaya bawaan, serta pengaturan build. Mulailah dari <code>SOURCE-NOTICE.txt</code> di dalamnya.</p>
+            <p><a class="text-link" href="https://github.com/omrizu/omrizu-updates">Rilis di GitHub <span aria-hidden="true">→</span></a></p>
           </section>
 
           <section id="failed" class="guide-section">
@@ -214,6 +222,7 @@ gpg --verify SHA256SUMS.asc</code></pre></div>
             <a href="faq.html">Tanya jawab</a>
             <a href="https://updates.omrizu.com/help/update/">Bantuan pembaruan</a>
             <a href="https://github.com/omrizu/omrizu-updates">Rilis di GitHub</a>
+            <a href="install.html#source">Kode sumber</a>
             <a href="https://ko-fi.com/omrizu">Dukung Omrizu</a>
           </div>
         </nav>
