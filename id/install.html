@@ -82,17 +82,17 @@
           <section id="check" class="guide-section">
             <h2>1. Periksa unduhan</h2>
             <p>Bandingkan SHA-256 yang tercantum di bagian unduhan dan di catatan rilis dengan yang dihitung komputer Anda. Lanjutkan hanya jika keduanya sama persis. Buka terminal di folder tempat berkas disimpan:</p>
-            <div class="cmd"><p class="cmd-label">Windows (PowerShell)</p><pre><code>Get-FileHash .\omrizu-windows-x86_64-153.9.0.11-setup.exe</code></pre></div>
-            <div class="cmd"><p class="cmd-label">macOS (Terminal)</p><pre><code>shasum -a 256 omrizu-macos-x86_64-153.9.0.11.dmg</code></pre></div>
-            <div class="cmd"><p class="cmd-label">Linux</p><pre><code>sha256sum omrizu_153.9.0-1omrizu19_amd64.deb
-sha256sum omrizu-linux-x86_64-153.9.0.11.tar.xz
+            <div class="cmd"><p class="cmd-label">Windows (PowerShell)</p><pre><code>Get-FileHash .\omrizu-windows-x86_64-153.9.0.12-setup.exe</code></pre></div>
+            <div class="cmd"><p class="cmd-label">macOS (Terminal)</p><pre><code>shasum -a 256 omrizu-macos-x86_64-153.9.0.12.dmg</code></pre></div>
+            <div class="cmd"><p class="cmd-label">Linux</p><pre><code>sha256sum omrizu_153.9.0-1omrizu20_amd64.deb
+sha256sum omrizu-linux-x86_64-153.9.0.12.tar.xz
 sha256sum omrizu-android-arm64-1.0-beta.3.apk</code></pre></div>
             <table class="sums">
               <tbody>
-                <tr><th scope="row"><code>omrizu-windows-x86_64-153.9.0.11-setup.exe</code></th><td><code>b5946e9f4bf7dda9b53c88ed7dc0b9cb6037dc50251c05f9a2564f88d15ff360</code></td></tr>
-                <tr><th scope="row"><code>omrizu-macos-x86_64-153.9.0.11.dmg</code></th><td><code>503bd7f1abffa38ff5213840367baf883a2dc3a96896709630cb5071b0142038</code></td></tr>
-                <tr><th scope="row"><code>omrizu_153.9.0-1omrizu19_amd64.deb</code></th><td><code>a5269ad9a462e53e5e8aec3cfcaa5dffbf5fb40dac554ef16db407f97b8fc702</code></td></tr>
-                <tr><th scope="row"><code>omrizu-linux-x86_64-153.9.0.11.tar.xz</code></th><td><code>cb0b87e9cd8a5b80e3b8efe8c038384bfda272505dabcfcafe79eebe66e6e595</code></td></tr>
+                <tr><th scope="row"><code>omrizu-windows-x86_64-153.9.0.12-setup.exe</code></th><td><code>a0e9b97dd559f7ad3de07ccc7565b50e7b956355b7bd97237bb072804547902d</code></td></tr>
+                <tr><th scope="row"><code>omrizu-macos-x86_64-153.9.0.12.dmg</code></th><td><code>1793ada673869173a2abda59072a8a691232c5decf717f7db7cf01aa45690e29</code></td></tr>
+                <tr><th scope="row"><code>omrizu_153.9.0-1omrizu20_amd64.deb</code></th><td><code>2fa06222425455ad9423ac1a118c66172f8417c9c2c3bc6743d5363c99f16332</code></td></tr>
+                <tr><th scope="row"><code>omrizu-linux-x86_64-153.9.0.12.tar.xz</code></th><td><code>3be34ca030902adddf191c5ac6ff9dcc4b346ce2e63dbdb4bff0e809bf32302f</code></td></tr>
                 <tr><th scope="row"><code>omrizu-android-arm64-1.0-beta.3.apk</code></th><td><code>229f49dc416bf369cfcc550168b995a2e80cdc074c3fd42dfd6b51630b7281df</code></td></tr>
               </tbody>
             </table>
@@ -100,7 +100,7 @@ sha256sum omrizu-android-arm64-1.0-beta.3.apk</code></pre></div>
           <h3 id="signature">Opsional: verifikasi daftar checksum yang ditandatangani</h3>
           <p>Checksum di halaman web hanya dapat dipercaya sejauh halamannya dapat dipercaya. Untuk pemeriksaan yang lebih kuat, rilis menyertakan SHA256SUMS.asc, daftar SHA-256 setiap berkas yang ditandatangani dengan kunci rilis Omrizu. Dengan GnuPG terpasang:</p>
           <div class="cmd"><pre><code>curl -LO https://omrizu.com/assets/omrizu-release-key.asc
-curl -LO https://github.com/omrizu/omrizu-updates/releases/download/153.9.0.11/SHA256SUMS.asc
+curl -LO https://github.com/omrizu/omrizu-updates/releases/download/153.9.0.12/SHA256SUMS.asc
 gpg --show-keys omrizu-release-key.asc
 gpg --import omrizu-release-key.asc
 gpg --verify SHA256SUMS.asc</code></pre></div>
@@ -112,34 +112,34 @@ gpg --verify SHA256SUMS.asc</code></pre></div>
           <section id="windows" class="guide-section">
             <h2>2. Windows 11</h2>
             <ol class="numbered">
-              <li>Jalankan <code>omrizu-windows-x86_64-153.9.0.11-setup.exe</code> setelah SHA-256-nya cocok.</li>
+              <li>Jalankan <code>omrizu-windows-x86_64-153.9.0.12-setup.exe</code> setelah SHA-256-nya cocok.</li>
               <li>Karena penginstal belum ditandatangani kode, Windows SmartScreen dapat menampilkan “Windows melindungi PC Anda”. Pilih <strong>Info selengkapnya</strong>, lalu <strong>Tetap jalankan</strong>, hanya untuk berkas ini. Windows juga menampilkan “Penerbit: Tidak dikenal”.</li>
               <li>Omrizu dipasang di <code>C:\Program Files\Omrizu</code>.</li>
             </ol>
-            <p><a class="btn btn-dark" href="https://github.com/omrizu/omrizu-updates/releases/download/153.9.0.11/omrizu-windows-x86_64-153.9.0.11-setup.exe">Unduh untuk Windows</a></p>
+            <p><a class="btn btn-dark" href="https://github.com/omrizu/omrizu-updates/releases/download/153.9.0.12/omrizu-windows-x86_64-153.9.0.12-setup.exe">Unduh untuk Windows</a></p>
           </section>
 
           <section id="macos" class="guide-section">
             <h2>3. macOS Intel</h2>
             <ol class="numbered">
-              <li>Buka <code>omrizu-macos-x86_64-153.9.0.11.dmg</code> dan seret OMRIZU ke Applications.</li>
+              <li>Buka <code>omrizu-macos-x86_64-153.9.0.12.dmg</code> dan seret OMRIZU ke Applications.</li>
               <li>Omrizu belum dinotarisasi oleh Apple, sehingga macOS menolak membukanya pertama kali.</li>
               <li>Setelah memeriksa SHA-256, buka <strong>Pengaturan Sistem → Privasi &amp; Keamanan</strong> dan pilih <strong>Tetap Buka</strong> untuk OMRIZU.</li>
             </ol>
-            <p><a class="btn btn-dark" href="https://github.com/omrizu/omrizu-updates/releases/download/153.9.0.11/omrizu-macos-x86_64-153.9.0.11.dmg">Unduh untuk Mac Intel</a></p>
+            <p><a class="btn btn-dark" href="https://github.com/omrizu/omrizu-updates/releases/download/153.9.0.12/omrizu-macos-x86_64-153.9.0.12.dmg">Unduh untuk Mac Intel</a></p>
           </section>
 
           <section id="linux" class="guide-section">
             <h2>4. Linux</h2>
             <h3>.deb untuk Debian, Ubuntu, dan Mint</h3>
             <p>Pasang sekali. Paket ini menambahkan repositori APT Omrizu yang ditandatangani, sehingga setiap pembaruan berikutnya datang bersama pembaruan sistem Anda.</p>
-            <div class="cmd"><pre><code>sudo apt install ./omrizu_153.9.0-1omrizu19_amd64.deb</code></pre></div>
+            <div class="cmd"><pre><code>sudo apt install ./omrizu_153.9.0-1omrizu20_amd64.deb</code></pre></div>
             <p><a class="text-link" href="https://updates.omrizu.com/linux/">Rincian repositori dan sidik jari kunci <span aria-hidden="true">→</span></a></p>
             <h3>Arsip .tar.xz</h3>
             <p>Ekstrak ke folder milik akun Anda, misalnya folder rumah, lalu jalankan <code>OMRIZU/Browser/omrizu</code>. Edisi ini memperbarui dirinya sendiri.</p>
-            <div class="cmd"><pre><code>tar -xJf omrizu-linux-x86_64-153.9.0.11.tar.xz
+            <div class="cmd"><pre><code>tar -xJf omrizu-linux-x86_64-153.9.0.12.tar.xz
 ./OMRIZU/Browser/omrizu</code></pre></div>
-            <p class="btn-row"><a class="btn btn-dark" href="https://github.com/omrizu/omrizu-updates/releases/download/apt/omrizu_153.9.0-1omrizu19_amd64.deb">Unduh .deb</a> <a class="btn btn-outline" href="https://github.com/omrizu/omrizu-updates/releases/download/153.9.0.11/omrizu-linux-x86_64-153.9.0.11.tar.xz">Arsip .tar.xz</a></p>
+            <p class="btn-row"><a class="btn btn-dark" href="https://github.com/omrizu/omrizu-updates/releases/download/apt/omrizu_153.9.0-1omrizu20_amd64.deb">Unduh .deb</a> <a class="btn btn-outline" href="https://github.com/omrizu/omrizu-updates/releases/download/153.9.0.12/omrizu-linux-x86_64-153.9.0.12.tar.xz">Arsip .tar.xz</a></p>
           </section>
 
           <section id="android" class="guide-section">
@@ -169,7 +169,7 @@ gpg --verify SHA256SUMS.asc</code></pre></div>
 
           <section id="manual" class="guide-section">
             <h2>7. Peningkatan manual satu kali</h2>
-            <p>Instalasi Windows versi 153.9.0.8 atau lebih lama di Program Files tidak dapat memperbarui dirinya ke 153.9.0.11. Pasang 153.9.0.11 sekali dengan penginstal; profil Anda tetap tersimpan. Pembaruan berikutnya berjalan seperti dijelaskan di atas.</p>
+            <p>Instalasi Windows versi 153.9.0.8 atau lebih lama di Program Files tidak dapat memperbarui dirinya ke 153.9.0.12. Pasang 153.9.0.12 sekali dengan penginstal; profil Anda tetap tersimpan. Pembaruan berikutnya berjalan seperti dijelaskan di atas.</p>
             <p>Instalasi Linux .deb versi 153.9.0.7 atau lebih lama: pasang .deb terbaru sekali; pembaruan berikutnya datang melalui APT.</p>
           </section>
 
